@@ -9,6 +9,8 @@ A responsive portfolio site to present selected software projects, technical int
 | [Turno Board](projects/turno-board/) | Schedules day and overnight shifts, checks conflicts and exports filtered CSVs | JavaScript, HTML, CSS |
 | [Stockroom API](projects/stockroom-api/) | Tracks inventory, filters low stock and records retry-safe movements | Python, SQLite, OpenAPI |
 | [Ledger Check](projects/ledger-check/) | Reconciles CSV transactions with configurable tolerance and JSON or CSV reports | Python, CSV, JSON |
+| [Contrast Lab](projects/contrast-lab/) | Checks text contrast, previews color pairs and generates CSS | JavaScript, HTML, CSS |
+| [Ruta Mínima](projects/ruta-minima/) | Finds the fastest route through a directed network from CSV | Go, Dijkstra, CSV |
 
 Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

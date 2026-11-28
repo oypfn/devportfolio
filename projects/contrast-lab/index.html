@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compara el contraste entre dos colores sRGB y consulta los umbrales WCAG para texto.">
+  <title>Contrast Lab · Contraste de texto</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Contrast Lab</h1>
+      <p>Comprueba si dos colores ofrecen contraste suficiente para texto.</p>
+    </header>
+    <div class="workspace">
+      <section class="panel" aria-labelledby="colors-title">
+        <h2 id="colors-title">Colores</h2>
+        <p id="format-hint">Usa 3 o 6 dígitos hexadecimales.</p>
+        <div class="color-field">
+          <label for="foreground">Texto</label>
+          <input id="foreground" value="#192A25" maxlength="7" spellcheck="false" autocapitalize="off" aria-describedby="format-hint">
+          <input id="foreground-picker" type="color" value="#192a25" aria-label="Selector del color del texto">
+        </div>
+        <div class="color-field">
+          <label for="background">Fondo</label>
+          <input id="background" value="#F2E9D9" maxlength="7" spellcheck="false" autocapitalize="off" aria-describedby="format-hint">
+          <input id="background-picker" type="color" value="#f2e9d9" aria-label="Selector del color del fondo">
+        </div>
+        <div class="actions">
+          <button id="swap" type="button">Intercambiar</button>
+          <button id="recommend" type="button">Probar negro o blanco</button>
+        </div>
+        <label class="css-label" for="css">CSS</label>
+        <textarea id="css" readonly rows="2" spellcheck="false"></textarea>
+        <button id="copy" class="primary" type="button">Copiar CSS</button>
+        <p id="status" role="status"></p>
+      </section>
+      <section class="panel" aria-labelledby="results-title">
+        <div class="results-header">
+          <h2 id="results-title">Resultado</h2>
+          <output id="ratio" aria-live="polite"></output>
+        </div>
+        <div id="preview">
+          <p class="example-large">Texto grande</p>
+          <p>La tipografía también necesita espacio.</p>
+        </div>
+        <table>
+          <caption>Contraste mínimo para texto · WCAG 2.2</caption>
+          <thead><tr><th scope="col">Nivel</th><th scope="col">Tamaño</th><th scope="col">Mínimo</th><th scope="col">Estado</th></tr></thead>
+          <tbody id="checks"></tbody>
+        </table>
+        <p class="note">Texto grande: al menos 18 pt, o 14 pt en negrita.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

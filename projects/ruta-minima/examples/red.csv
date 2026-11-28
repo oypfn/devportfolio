@@ -1,0 +1,9 @@
+from,to,minutes
+Puerto,Mercado,5
+Mercado,Estación Central,6
+Estación Central,Museo,4
+Puerto,Estación Central,13
+Mercado,Museo,15
+Estación Central,Puerto,10
+Museo,Estación Central,4
+Aeródromo,Mirador,7

@@ -1,11 +1,13 @@
 # Proyectos de desarrollo de aplicaciones
 
-Tres proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cinco proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
 | [Turno Board](turno-board/) | Planifica turnos, incluidos los nocturnos, detecta solapamientos y exporta el calendario filtrado | HTML, CSS, JavaScript |
 | [Stockroom API](stockroom-api/) | Gestiona existencias, registra movimientos y permite reintentos sin duplicarlos | Python, SQLite, REST |
 | [Ledger Check](ledger-check/) | Concilia transacciones CSV con salidas en texto, JSON o CSV | Python, CSV, JSON |
+| [Contrast Lab](contrast-lab/) | Comprueba el contraste de texto y genera CSS para colores de texto y fondo | JavaScript, HTML, CSS |
+| [Ruta Mínima](ruta-minima/) | Calcula la ruta más rápida en una red dirigida importada desde CSV | Go, Dijkstra, CSV |
 
-Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto. Los tres proyectos se pueden ejecutar localmente sin instalar dependencias de aplicación.
+Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto. Los cinco proyectos se pueden ejecutar localmente sin instalar dependencias de aplicación.

@@ -31,6 +31,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: projects/ruta-minima/go.mod
+          cache: false
+      - name: Contrast Lab
+        working-directory: projects/contrast-lab
+        run: node --test
+      - name: Ruta Mínima
+        working-directory: projects/ruta-minima
+        run: |
+          go test ./...
+          go vet ./...
       - name: Turno Board
         working-directory: projects/turno-board
         run: node --test
