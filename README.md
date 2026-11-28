@@ -12,8 +12,8 @@ A responsive portfolio site to present selected software projects, technical int
 
 Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
-## Personalization required before publishing
-Replace the placeholder contact email in `src/App.tsx` with a verified address. Review the biography, skill list and availability statement so every claim reflects your real experience.
+## Contact
+The site links to the public GitHub profile. To add another contact method, update `src/App.tsx` with a verified address or profile.
 
 ## Run locally
 ```bash
