@@ -1,0 +1,42 @@
+name: Application project tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'projects/**'
+      - '.github/workflows/application-projects.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'projects/**'
+      - '.github/workflows/application-projects.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  projects:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Turno Board
+        working-directory: projects/turno-board
+        run: node --test
+      - name: Stockroom API
+        working-directory: projects/stockroom-api
+        run: python -m unittest -v
+      - name: Ledger Check
+        working-directory: projects/ledger-check
+        run: python -m unittest -v

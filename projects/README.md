@@ -1,9 +1,11 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cada carpeta contiene un proyecto independiente con instrucciones y pruebas.
+Tres proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
-| [Turno Board](turno-board/) | Planificador semanal de turnos con exportación CSV | HTML, CSS, JavaScript |
-| [Stockroom API](stockroom-api/) | API de inventario con historial de movimientos | Python, SQLite, REST |
-| [Ledger Check](ledger-check/) | Conciliación de transacciones CSV desde la terminal | Python, CSV, JSON |
+| [Turno Board](turno-board/) | Planifica turnos, incluidos los nocturnos, detecta solapamientos y exporta el calendario filtrado | HTML, CSS, JavaScript |
+| [Stockroom API](stockroom-api/) | Gestiona existencias, registra movimientos y permite reintentos sin duplicarlos | Python, SQLite, REST |
+| [Ledger Check](ledger-check/) | Concilia transacciones CSV con salidas en texto, JSON o CSV | Python, CSV, JSON |
+
+Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto. Los tres proyectos se pueden ejecutar localmente sin instalar dependencias de aplicación.

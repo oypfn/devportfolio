@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { addDays, dateKey, minutes, monday, overlaps, toCsv } from "./schedule.mjs";
+import { addDays, dateKey, duration, minutes, monday, overlaps, toCsv, validateShift } from "./schedule.mjs";
 
 const shift = { person: "Ane", date: "2026-11-28", start: "09:00", end: "13:00" };
 
@@ -19,4 +19,19 @@ test("adjacent shifts are allowed but intersecting shifts are rejected", () => {
 
 test("CSV escapes quotes and neutralizes spreadsheet formulas in names", () => {
   assert.match(toCsv([{ ...shift, person: '=A1,"x"' }]), /"'=A1,""x"""/);
+});
+
+test("a night shift overlaps the following day and preserves its duration", () => {
+  const night = { ...shift, date: "2026-12-31", start: "22:00", end: "06:00", person: "María" };
+  assert.equal(duration(night), 480);
+  assert.equal(overlaps(night, { ...night, date: "2027-01-01", start: "05:45", end: "08:00", person: "MARI\u0301A" }), true);
+  assert.equal(overlaps(night, { ...night, date: "2027-01-01", start: "06:00", end: "08:00" }), false);
+  assert.match(toCsv([night]), /,"Sí"$/);
+});
+
+test("invalid calendar dates, equal endpoints and blank names are rejected", () => {
+  assert.notEqual(validateShift({ ...shift, date: "2026-02-29" }), "");
+  assert.notEqual(validateShift({ ...shift, end: shift.start }), "");
+  assert.notEqual(validateShift({ ...shift, person: "   " }), "");
+  assert.equal(validateShift({ ...shift, date: "2028-02-29" }), "");
 });

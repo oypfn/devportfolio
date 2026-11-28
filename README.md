@@ -6,14 +6,14 @@ A responsive portfolio site to present selected software projects, technical int
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [Turno Board](projects/turno-board/) | Plans weekly shifts, checks overlaps, and exports CSV files | JavaScript, HTML, CSS |
-| [Stockroom API](projects/stockroom-api/) | Tracks inventory levels and records stock movements | Python, SQLite, REST |
-| [Ledger Check](projects/ledger-check/) | Compares transaction CSVs by reference and amount | Python, CSV, JSON |
+| [Turno Board](projects/turno-board/) | Schedules day and overnight shifts, checks conflicts and exports filtered CSVs | JavaScript, HTML, CSS |
+| [Stockroom API](projects/stockroom-api/) | Tracks inventory, filters low stock and records retry-safe movements | Python, SQLite, OpenAPI |
+| [Ledger Check](projects/ledger-check/) | Reconciles CSV transactions with configurable tolerance and JSON or CSV reports | Python, CSV, JSON |
 
-Each project has its own setup guide in Spanish and automated tests.
+Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
 ## Personalization required before publishing
-Replace the placeholder contact email in `src/App.tsx` with a verified address. Review the biography, skill list and availability statement so every claim reflects your real experience. Project descriptions are marked as in development and should only be changed when the linked repositories support those claims.
+Replace the placeholder contact email in `src/App.tsx` with a verified address. Review the biography, skill list and availability statement so every claim reflects your real experience.
 
 ## Run locally
 ```bash
@@ -25,7 +25,7 @@ npm run lint
 
 ## Features
 - Responsive section-based layout
-- Selected projects linked to GitHub repositories
+- Selected projects linked to their source files and run guides
 - About, skills and contact sections
 - No third-party analytics or tracking
 
