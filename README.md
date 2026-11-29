@@ -15,7 +15,12 @@ A responsive portfolio site to present selected software projects, technical int
 Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
 ## Contact
-The site links to the public GitHub profile. To add another contact method, update `src/App.tsx` with a verified address or profile.
+**Rayane Achou · Bilbao, Spain**
+
+- [Connect on LinkedIn](https://www.linkedin.com/in/rayane-achou-9790b93b9/)
+- [GitHub profile](https://github.com/oypfn)
+
+For a quick look at the work, start with [Contrast Lab](projects/contrast-lab/) for web accessibility, [Stockroom API](projects/stockroom-api/) for API design and testing, or [Turno Board](projects/turno-board/) for practical interface logic.
 
 ## Run locally
 ```bash
