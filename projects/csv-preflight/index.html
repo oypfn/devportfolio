@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>CSV Preflight</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./csv.js"></script><script defer src="./app.js"></script>
+<main>
+<header><p class="eyebrow">CONTROL DE IMPORTACIÓN</p><h1>CSV Preflight<span>.</span></h1><p>Revisa tu inventario antes de importarlo.</p></header>
+<section class="input" aria-label="Origen de datos">
+<div><label for="file">Archivo CSV local</label><input id="file" type="file" accept=".csv,text/csv"><small>UTF-8 · hasta 2 MB · sin subir el archivo</small></div>
+<button id="demo" type="button">Cargar ejemplo</button>
+</section>
+<section id="result" aria-labelledby="summary" hidden>
+<p class="eyebrow">RESULTADO</p><h2 id="summary" aria-live="polite"></h2>
+<div class="stats" id="stats"></div>
+<h3>Incidencias por línea</h3><ul id="issues"></ul>
+</section>
+<footer>Esquema de inventario: <code>sku</code>, <code>name</code>, <code>quantity</code>.</footer>
+</main>
