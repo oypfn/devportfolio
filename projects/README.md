@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Seis proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Siete proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -10,5 +10,6 @@ Seis proyectos independientes con guía de ejecución, datos de ejemplo y prueba
 | [Contrast Lab](contrast-lab/) | Comprueba el contraste de texto y genera CSS para colores de texto y fondo | JavaScript, HTML, CSS |
 | [Ruta Mínima](ruta-minima/) | Calcula la ruta más rápida en una red dirigida importada desde CSV | Go, Dijkstra, CSV |
 | [CSV Preflight](csv-preflight/) | Valida archivos CSV de inventario y localiza incidencias por línea sin subir archivos | JavaScript, HTML, CSS |
+| [JSON Fixture Diff](json-fixture-diff/) | Compara respuestas JSON locales y señala cambios por ruta | Python, JSON |
 
-Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto. Los seis proyectos se pueden ejecutar localmente sin instalar dependencias de aplicación.
+Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto. Los siete proyectos se pueden ejecutar localmente sin instalar dependencias de aplicación.

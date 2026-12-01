@@ -12,6 +12,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Contrast Lab](projects/contrast-lab/) | Checks text contrast, previews color pairs and generates CSS | JavaScript, HTML, CSS |
 | [Ruta Mínima](projects/ruta-minima/) | Finds the fastest route through a directed network from CSV | Go, Dijkstra, CSV |
 | [CSV Preflight](projects/csv-preflight/) | Validates local inventory CSVs and pinpoints import errors by line | JavaScript, HTML, CSS |
+| [JSON Fixture Diff](projects/json-fixture-diff/) | Compares local JSON fixtures and reports structural changes by path | Python, JSON |
 
 Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
