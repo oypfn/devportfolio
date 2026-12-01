@@ -2,6 +2,12 @@
 
 A responsive portfolio site to present selected software projects, technical interests and contact information.
 
+## Proyectos destacados
+
+- **[StockFlow](https://github.com/oypfn/stockflow-inventory)** · Aplicación de inventario con React y TypeScript.
+- **[Stockroom API](projects/stockroom-api/)** · API REST con Python y SQLite para gestionar existencias y registrar movimientos sin duplicarlos al reintentar.
+- **[JSON Fixture Diff](projects/json-fixture-diff/)** · Herramienta en Python para comparar respuestas JSON y detectar cambios de tipo antes de integrar una API.
+
 ## Application projects
 
 | Project | What it does | Stack |
@@ -21,8 +27,6 @@ Each project has a Spanish setup guide, runnable examples and automated tests. S
 
 - [Connect on LinkedIn](https://www.linkedin.com/in/rayane-achou-9790b93b9/)
 - [GitHub profile](https://github.com/oypfn)
-
-For a quick look at the work, start with [Contrast Lab](projects/contrast-lab/) for web accessibility, [Stockroom API](projects/stockroom-api/) for API design and testing, or [Turno Board](projects/turno-board/) for practical interface logic.
 
 ## Run locally
 ```bash
