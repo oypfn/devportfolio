@@ -8,6 +8,9 @@ A responsive portfolio site to present selected software projects, technical int
 - **[Stockroom API](projects/stockroom-api/)** · API REST con Python y SQLite para gestionar existencias y registrar movimientos sin duplicarlos al reintentar.
 - **[JSON Fixture Diff](projects/json-fixture-diff/)** · Herramienta en Python para comparar respuestas JSON y detectar cambios de tipo antes de integrar una API.
 
+- **[Join Lens](projects/join-lens/)** · Laboratorio visual de SQL para rastrear coincidencias y claves duplicadas.
+- **[Focus Route](projects/focus-route/)** · Comparación de navegación con teclado antes y después de corregir el orden del HTML.
+
 ## Application projects
 
 | Project | What it does | Stack |
@@ -20,6 +23,8 @@ A responsive portfolio site to present selected software projects, technical int
 | [CSV Preflight](projects/csv-preflight/) | Validates local inventory CSVs and pinpoints import errors by line | JavaScript, HTML, CSS |
 | [JSON Fixture Diff](projects/json-fixture-diff/) | Compares local JSON fixtures and reports structural changes by path | Python, JSON |
 | [HTTP Status Desk](projects/http-status-desk/) | Summarizes local HTTP logs and compares 5xx errors and p95 latency by route | JavaScript, HTML, CSS |
+| [Join Lens](projects/join-lens/) | Shows where each SQL JOIN result comes from, including duplicates and NULL keys | JavaScript, SQL, SQLite tests |
+| [Focus Route](projects/focus-route/) | Compares actual keyboard focus against visual order in two checkout examples | HTML, CSS Grid, JavaScript |
 
 Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

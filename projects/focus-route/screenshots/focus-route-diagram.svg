@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<title>Focus Route: el foco del teclado antes y después</title>
+<desc>Dos columnas ordenadas visualmente como Contacto, Envío, Revisar pedido y Confirmar. Los números de la izquierda se leen 01, 03, 02, 04. Los de la derecha se leen 01, 02, 03, 04.</desc>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#43556c"/></pattern><marker id="orange" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto-start-reverse"><path d="M1 1L9 5 1 9" fill="none" stroke="#ad4935" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="green" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8" refY="5" orient="auto-start-reverse"><path d="M1 1L9 5 1 9" fill="none" stroke="#46764b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1200" height="900" fill="#121925"/>
+<rect x="826" y="46" width="326" height="210" rx="18" fill="#192433" stroke="#3b4e63"/><rect x="827" y="47" width="324" height="208" rx="17" fill="url(#grid)" opacity=".8"/>
+<path d="M982 122 H1104 V209 H1015" fill="none" stroke="#96a9be" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="860" y="90" width="138" height="70" rx="12" fill="#769e49"/><rect x="860" y="81" width="138" height="70" rx="12" fill="#c6ff70" stroke="#e0f9b9"/>
+<text x="879" y="125" font-family="DejaVu Sans Mono,monospace" font-size="33" font-weight="700" fill="#162331">Tab ↹</text>
+<circle cx="1104" cy="186" r="19" fill="#192433" stroke="#ffb39e"/><text x="1104" y="192" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="14" font-weight="700" fill="#ffb39e">02</text>
+<circle cx="1018" cy="209" r="19" fill="#192433" stroke="#c6ff70"/><text x="1018" y="215" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="14" font-weight="700" fill="#c6ff70">03</text>
+<g font-family="DejaVu Sans,sans-serif"><rect x="48" y="49" width="30" height="30" rx="7" fill="#c6ff70"/><path d="M54 72h8v-9h9m-4-4 4 4-4 4" fill="none" stroke="#162331" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="89" y="72" font-size="22" font-weight="700" fill="#f3f5ef">Focus Route</text>
+<text x="48" y="142" font-size="56" font-weight="700" letter-spacing="-2.5" fill="#f3f5ef">¿Adónde va el foco</text>
+<text x="48" y="202" font-size="56" font-weight="700" letter-spacing="-2.5" fill="#f3f5ef">cuando pulsas <tspan fill="#c6ff70">Tab</tspan>?</text>
+<text x="49" y="247" font-size="20" fill="#becbd9">Mismo orden en pantalla. Distinto orden con el teclado.</text>
+</g>
+<rect x="48" y="289" width="539" height="486" rx="19" fill="#f4f3e8" stroke="#c7c9be"/>
+<text x="72" y="326" fill="#87412e" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="15" text-anchor="start">01 / ANTES</text>
+<text x="72" y="362" fill="#1c2a39" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="26" text-anchor="start">El foco salta la fila</text>
+<rect x="72" y="387" width="389" height="61" rx="9" fill="#fffcf5" stroke="#d6d8cc"/>
+<rect x="84" y="398" width="43" height="39" rx="7" fill="#ffe1d8" stroke="none"/>
+<text x="105.5" y="424" fill="#87412e" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18" text-anchor="middle">01</text>
+<text x="142" y="425" fill="#253342" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" text-anchor="start">Contacto</text>
+<rect x="72" y="462" width="389" height="61" rx="9" fill="#fffcf5" stroke="#d6d8cc"/>
+<rect x="84" y="473" width="43" height="39" rx="7" fill="#ffe1d8" stroke="none"/>
+<text x="105.5" y="499" fill="#87412e" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18" text-anchor="middle">03</text>
+<text x="142" y="500" fill="#253342" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" text-anchor="start">Envío</text>
+<rect x="72" y="537" width="389" height="61" rx="9" fill="#fffcf5" stroke="#d6d8cc"/>
+<rect x="84" y="548" width="43" height="39" rx="7" fill="#ffe1d8" stroke="none"/>
+<text x="105.5" y="574" fill="#87412e" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18" text-anchor="middle">02</text>
+<text x="142" y="575" fill="#253342" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" text-anchor="start">Revisar pedido</text>
+<rect x="72" y="612" width="389" height="61" rx="9" fill="#fffcf5" stroke="#d6d8cc"/>
+<rect x="84" y="623" width="43" height="39" rx="7" fill="#ffe1d8" stroke="none"/>
+<text x="105.5" y="649" fill="#87412e" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18" text-anchor="middle">04</text>
+<text x="142" y="650" fill="#253342" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" text-anchor="start">Confirmar</text>
+<path d="M503 431 C515.0 472.48 515.0 511.52 527 553" fill="none" stroke="#ad4935" stroke-width="2.7" marker-end="url(#orange)"/>
+<path d="M515 565 C473 541.88 473 520.12 487 497" fill="none" stroke="#ad4935" stroke-width="2.7" marker-end="url(#orange)"/>
+<path d="M500 506 C501.5 547.48 501.5 586.52 503 628" fill="none" stroke="#ad4935" stroke-width="2.7" marker-end="url(#orange)"/>
+<circle cx="503" cy="418" r="12" fill="#ffe1d8" stroke="#ad4935" stroke-width="2"/>
+<text x="503" y="423" fill="#87412e" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="14" text-anchor="middle">1</text>
+<circle cx="527" cy="568" r="12" fill="#ffe1d8" stroke="#ad4935" stroke-width="2"/>
+<text x="527" y="573" fill="#87412e" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="14" text-anchor="middle">2</text>
+<circle cx="500" cy="493" r="12" fill="#ffe1d8" stroke="#ad4935" stroke-width="2"/>
+<text x="500" y="498" fill="#87412e" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="14" text-anchor="middle">3</text>
+<circle cx="503" cy="643" r="12" fill="#ffe1d8" stroke="#ad4935" stroke-width="2"/>
+<text x="503" y="648" fill="#87412e" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="14" text-anchor="middle">4</text>
+<text x="72" y="718" fill="#87412e" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="14" text-anchor="start">SECUENCIA AL PULSAR TAB</text>
+<text x="72" y="747" fill="#253342" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="19" text-anchor="start">Contacto → Revisar → Envío → Confirmar</text>
+<rect x="613" y="289" width="539" height="486" rx="19" fill="#f4f3e8" stroke="#c7c9be"/>
+<text x="637" y="326" fill="#365d37" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="15" text-anchor="start">02 / DESPUÉS</text>
+<text x="637" y="362" fill="#1c2a39" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="26" text-anchor="start">El foco sigue el formulario</text>
+<rect x="637" y="387" width="389" height="61" rx="9" fill="#fffcf5" stroke="#d6d8cc"/>
+<rect x="649" y="398" width="43" height="39" rx="7" fill="#e0edca" stroke="none"/>
+<text x="670.5" y="424" fill="#365d37" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18" text-anchor="middle">01</text>
+<text x="707" y="425" fill="#253342" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" text-anchor="start">Contacto</text>
+<rect x="637" y="462" width="389" height="61" rx="9" fill="#fffcf5" stroke="#d6d8cc"/>
+<rect x="649" y="473" width="43" height="39" rx="7" fill="#e0edca" stroke="none"/>
+<text x="670.5" y="499" fill="#365d37" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18" text-anchor="middle">02</text>
+<text x="707" y="500" fill="#253342" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" text-anchor="start">Envío</text>
+<rect x="637" y="537" width="389" height="61" rx="9" fill="#fffcf5" stroke="#d6d8cc"/>
+<rect x="649" y="548" width="43" height="39" rx="7" fill="#e0edca" stroke="none"/>
+<text x="670.5" y="574" fill="#365d37" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18" text-anchor="middle">03</text>
+<text x="707" y="575" fill="#253342" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" text-anchor="start">Revisar pedido</text>
+<rect x="637" y="612" width="389" height="61" rx="9" fill="#fffcf5" stroke="#d6d8cc"/>
+<rect x="649" y="623" width="43" height="39" rx="7" fill="#e0edca" stroke="none"/>
+<text x="670.5" y="649" fill="#365d37" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18" text-anchor="middle">04</text>
+<text x="707" y="650" fill="#253342" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" text-anchor="start">Confirmar</text>
+<path d="M1068 431 C1068.0 446.98 1068.0 462.02 1068 478" fill="none" stroke="#46764b" stroke-width="2.7" marker-end="url(#green)"/>
+<path d="M1068 506 C1068.0 521.98 1068.0 537.02 1068 553" fill="none" stroke="#46764b" stroke-width="2.7" marker-end="url(#green)"/>
+<path d="M1068 581 C1068.0 596.98 1068.0 612.02 1068 628" fill="none" stroke="#46764b" stroke-width="2.7" marker-end="url(#green)"/>
+<circle cx="1068" cy="418" r="12" fill="#e0edca" stroke="#46764b" stroke-width="2"/>
+<text x="1068" y="423" fill="#365d37" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="14" text-anchor="middle">1</text>
+<circle cx="1068" cy="493" r="12" fill="#e0edca" stroke="#46764b" stroke-width="2"/>
+<text x="1068" y="498" fill="#365d37" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="14" text-anchor="middle">2</text>
+<circle cx="1068" cy="568" r="12" fill="#e0edca" stroke="#46764b" stroke-width="2"/>
+<text x="1068" y="573" fill="#365d37" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="14" text-anchor="middle">3</text>
+<circle cx="1068" cy="643" r="12" fill="#e0edca" stroke="#46764b" stroke-width="2"/>
+<text x="1068" y="648" fill="#365d37" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="14" text-anchor="middle">4</text>
+<text x="637" y="718" fill="#365d37" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="14" text-anchor="start">SECUENCIA AL PULSAR TAB</text>
+<text x="637" y="747" fill="#253342" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="19" text-anchor="start">Contacto → Envío → Revisar → Confirmar</text>
+<line x1="48" y1="814" x2="1152" y2="814" stroke="#48586b"/>
+<text x="48" y="851" fill="#c6ff70" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="15" text-anchor="start">DIAGRAMA DEL CASO DE DEMOSTRACIÓN</text>
+<text x="1152" y="851" fill="#becbd9" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="15" text-anchor="end">HTML · CSS GRID · NAVEGACIÓN NATIVA</text>
+</svg>

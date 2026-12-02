@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join Lens — SQL en movimiento</title>
+  <meta name="description" content="Un laboratorio visual para entender qué filas conserva cada JOIN de SQL, por qué se multiplican y cómo se comporta NULL.">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#laboratorio">Ir al laboratorio</a>
+<div class="shell">
+  <header class="mast">
+    <a class="brand" href="./" aria-label="Join Lens, inicio"><span class="brandmark" aria-hidden="true"><i></i><i></i></span>Join<span>Lens</span></a>
+    <div class="mastmeta"><span class="live" aria-hidden="true"></span> Laboratorio SQL <span class="rule"></span> <span>01 / Explorador</span></div>
+  </header>
+  <main id="laboratorio">
+    <section class="intro" aria-labelledby="titular">
+      <div>
+        <p class="eyebrow"><span>01</span> &nbsp; / &nbsp; RELACIONES ENTRE TABLAS</p>
+        <h1 id="titular">Cada <em>JOIN</em><br>cuenta otra historia.</h1>
+        <p class="lead">Cambia la unión, sigue los enlaces y descubre qué filas llegan al resultado.</p>
+      </div>
+      <div class="fixture">
+        <label for="fixture">DATOS DE EJEMPLO</label>
+        <select id="fixture"><option value="comercio">Clientes y pedidos</option><option value="taller">Inscripciones y sesiones</option></select>
+        <p>Datos ficticios · Sin servidor ni registro</p>
+      </div>
+    </section>
+    <div class="workbar">
+      <fieldset id="join-control">
+        <legend class="sr">Tipo de JOIN</legend>
+        <label><input type="radio" name="join" value="inner"><span>INNER <small>JOIN</small></span></label>
+        <label><input type="radio" name="join" value="left"><span>LEFT <small>JOIN</small></span></label>
+        <label><input type="radio" name="join" value="right"><span>RIGHT <small>JOIN</small></span></label>
+        <label><input type="radio" name="join" value="full" checked><span>FULL <small>JOIN</small></span></label>
+      </fieldset>
+      <div id="headline" role="status" aria-atomic="true"></div>
+    </div>
+
+    <section class="graph panel" aria-labelledby="graph-title">
+      <div class="panel-top"><div><p class="eyebrow">01 / ORIGEN</p><h2 id="graph-title">Mapa de coincidencias</h2></div>
+      <div class="key"><span><i class="swatch linked"></i> Coinciden</span><span><i class="swatch kept"></i> Sin pareja</span><span><i class="swatch dropped"></i> Excluida</span></div></div>
+      <div class="network">
+        <div class="dataset" id="left-table"></div>
+        <div class="bridges"><span id="predicate">A.clave = B.clave</span><svg id="edges" aria-hidden="true"></svg></div>
+        <div class="dataset" id="right-table"></div>
+      </div>
+      <div class="graph-foot"><p id="edge-description" class="legend-note"></p><button class="text-btn" id="reset-filter" type="button" disabled>Quitar selección</button></div>
+    </section>
+
+    <div class="lower">
+      <section class="panel output" aria-labelledby="output-title">
+        <div class="panel-top"><div><p class="eyebrow">02 / SALIDA</p><h2 id="output-title">Filas del resultado</h2></div><p id="shown" class="count"></p></div>
+        <div id="result-wrap"></div>
+      </section>
+      <aside class="panel inspector" aria-labelledby="sql-title">
+        <div class="panel-top"><div><p class="eyebrow">03 / CONSULTA</p><h2 id="sql-title">SQL equivalente</h2></div><button type="button" class="copy" id="copy">Copiar SQL</button></div>
+        <pre tabindex="0" aria-label="Consulta SQL"><code id="sql"></code></pre>
+        <p class="sr" id="copy-status" role="status"></p>
+        <p class="mode-note" id="mode-note"></p>
+        <details><summary>¿Qué pasa con los duplicados y NULL?</summary><p>Una clave presente dos veces en A y tres veces en B produce seis parejas. Con <code>=</code>, <code>NULL</code> nunca coincide, ni siquiera consigo mismo. En un JOIN externo, las columnas del lado sin pareja se rellenan con <code>NULL</code>.</p></details>
+      </aside>
+    </div>
+  </main>
+  <footer><span>JOIN LENS / LABORATORIO INTERACTIVO</span><span>Igualdad por una clave · Semántica SQL, no motor de base de datos</span></footer>
+</div>
+</body>
+</html>

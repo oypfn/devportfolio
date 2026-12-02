@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111827"><title>Focus Route · Laboratorio de navegación por teclado</title><link rel="stylesheet" href="./style.css"><script type="module" src="./app.mjs"></script></head>
+<body>
+<a class="skip" href="#laboratorio">Saltar al laboratorio</a>
+<header class="wrap topbar"><div class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" width="32" height="32"><rect x="1" y="1" width="30" height="30" rx="8" fill="#c6ff70"/><path d="M8 23h7v-7h9m-4-4 4 4-4 4M8 20v6" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Focus Route</div><a href="#guia">Cómo funciona <span aria-hidden="true">↗</span></a></header>
+<main class="wrap" id="laboratorio" tabindex="-1">
+<section class="hero" aria-labelledby="heading"><div><p class="eyebrow"><span aria-hidden="true"></span> LABORATORIO DE ACCESIBILIDAD</p><h1 id="heading">¿Adónde va el foco<br>cuando pulsas <em>Tab</em>?</h1><p class="intro">Dos formularios que parecen iguales. Solo uno se recorre en el orden que esperas.</p></div><div class="hero-index" aria-hidden="true"><div class="hero-grid"></div><span class="hero-kbd">Tab <span>↹</span></span><i class="path-one"></i><i class="path-two"></i><b>01</b><b>02</b><small>ORDEN VISUAL ≠ ORDEN DEL DOM</small></div></section>
+<section class="lab" aria-label="Comparador de orden de foco">
+<div class="labbar"><div><span class="label">CASO 01</span><h2>Confirmación de un pedido</h2></div><div class="switch" role="group" aria-label="Ruta para recorrer"><button type="button" data-mode="before" aria-pressed="true" aria-controls="panel-before">Antes</button><button type="button" data-mode="after" aria-pressed="false" aria-controls="panel-after">Después</button></div></div>
+<div class="comparison">
+ <section class="pane before" id="panel-before" aria-labelledby="title-before">
+  <header class="pane-header"><div><p class="version">01 / ANTES</p><h3 id="title-before">El foco salta la fila</h3></div><span class="badge"><span aria-hidden="true">!</span> 2 fuera de lugar</span></header>
+  <div class="fixture" data-fixture="before" aria-label="Demostración antes">
+    <button class="field contact" type="button" data-item="contact"><span class="rank" aria-label="Tab 1">01</span><span class="field-body"><b>Contacto</b><small>Correo electrónico</small></span><span class="arrow" aria-hidden="true">›</span></button>
+    <button class="field review" type="button" data-item="review"><span class="rank" aria-label="Tab 2">02</span><span class="field-body"><b>Revisar pedido</b><small>Productos y total</small></span><span class="arrow" aria-hidden="true">›</span></button>
+    <button class="field shipping" type="button" data-item="shipping"><span class="rank" aria-label="Tab 3">03</span><span class="field-body"><b>Envío</b><small>Dirección de entrega</small></span><span class="arrow" aria-hidden="true">›</span></button>
+    <button class="field confirm" type="button" data-item="confirm"><span class="rank" aria-label="Tab 4">04</span><span class="field-body"><b>Confirmar</b><small>Finalizar la compra</small></span><span class="arrow" aria-hidden="true">›</span></button>
+  </div>
+  <p class="pathline"><b>Orden de Tab</b><span>Contacto → Revisar → Envío → Confirmar</span></p>
+ </section>
+ <section class="pane after" id="panel-after" aria-labelledby="title-after">
+  <header class="pane-header"><div><p class="version">02 / DESPUÉS</p><h3 id="title-after">El foco sigue el formulario</h3></div><span class="badge"><span aria-hidden="true">✓</span> 0 fuera de lugar</span></header>
+  <div class="fixture" data-fixture="after" aria-label="Demostración después">
+    <button class="field contact" type="button" data-item="contact"><span class="rank" aria-label="Tab 1">01</span><span class="field-body"><b>Contacto</b><small>Correo electrónico</small></span><span class="arrow" aria-hidden="true">›</span></button>
+    <button class="field shipping" type="button" data-item="shipping"><span class="rank" aria-label="Tab 2">02</span><span class="field-body"><b>Envío</b><small>Dirección de entrega</small></span><span class="arrow" aria-hidden="true">›</span></button>
+    <button class="field review" type="button" data-item="review"><span class="rank" aria-label="Tab 3">03</span><span class="field-body"><b>Revisar pedido</b><small>Productos y total</small></span><span class="arrow" aria-hidden="true">›</span></button>
+    <button class="field confirm" type="button" data-item="confirm"><span class="rank" aria-label="Tab 4">04</span><span class="field-body"><b>Confirmar</b><small>Finalizar la compra</small></span><span class="arrow" aria-hidden="true">›</span></button>
+  </div>
+  <p class="pathline"><b>Orden de Tab</b><span>Contacto → Envío → Revisar → Confirmar</span></p>
+ </section>
+</div>
+<div class="transport"><div class="reading"><span class="live-dot" aria-hidden="true"></span><p id="status" role="status"><strong>Listo para empezar.</strong><span> Elige una ruta y recórrela.</span></p></div><div class="controls"><button id="prev" type="button" aria-label="Paso anterior" disabled>‹</button><button id="next" type="button" aria-label="Paso siguiente">›</button><button id="play" type="button"><span aria-hidden="true">▷</span> Reproducir</button><button id="enter" type="button">Probar con Tab <span aria-hidden="true">↹</span></button></div></div>
+</section>
+<section class="guide" id="guia" aria-labelledby="guide-title"><div class="guide-aside"><p class="label">INSPECCIÓN DEL CASO</p><h2 id="guide-title">Mismo aspecto.<br>Distinto orden.</h2><p>El número de cada control indica su lugar en la secuencia del teclado, no su posición en pantalla.</p><button id="copy" type="button">Copiar informe <span aria-hidden="true">↗</span></button><span id="copy-status" role="status"></span></div><div class="guide-notes"><div><span>01</span><p><strong>Reproduce o avanza un paso.</strong> El contorno marca el control de la secuencia. Pulsa Esc para detener la reproducción.</p></div><div><span>02</span><p><strong>Prueba el foco real.</strong> «Probar con Tab» lleva al primer control. Usa <kbd>Tab</kbd> y <kbd>Mayús</kbd> + <kbd>Tab</kbd>; el foco puede salir de la maqueta.</p></div><div><span>03</span><p><strong>Corrige el orden del HTML.</strong> Coloca Envío antes de Revisar pedido en el DOM. El CSS puede mover un elemento en pantalla sin cambiar su orden con Tab.</p></div></div></section>
+<details id="fallback" hidden><summary>Informe para seleccionar y copiar</summary><textarea id="report" readonly aria-label="Informe de revisión" rows="8"></textarea></details>
+</main>
+<footer class="wrap footer"><span>Focus Route · Caso de demostración, sin datos reales.</span><a href="https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html">WCAG 2.2 · Orden del foco ↗</a></footer>
+</body></html>
