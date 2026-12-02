@@ -19,6 +19,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Ruta Mínima](projects/ruta-minima/) | Finds the fastest route through a directed network from CSV | Go, Dijkstra, CSV |
 | [CSV Preflight](projects/csv-preflight/) | Validates local inventory CSVs and pinpoints import errors by line | JavaScript, HTML, CSS |
 | [JSON Fixture Diff](projects/json-fixture-diff/) | Compares local JSON fixtures and reports structural changes by path | Python, JSON |
+| [HTTP Status Desk](projects/http-status-desk/) | Summarizes local HTTP logs and compares 5xx errors and p95 latency by route | JavaScript, HTML, CSS |
 
 Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

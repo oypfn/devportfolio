@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>HTTP Status Desk · Laboratorio DAW</title><link rel="stylesheet" href="style.css"><script defer src="metrics.js"></script><script defer src="app.js"></script></head>
+<body>
+<a class="skip" href="#main">Saltar al análisis</a>
+<header><div class="frame"><div class="brand"><b aria-hidden="true">⌁</b> STATUS DESK <span>LAB / 01</span></div><p>PORTAFOLIO DAW <i aria-hidden="true"></i> HERRAMIENTA LOCAL</p></div></header>
+<main id="main">
+<section class="hero"><p class="eyebrow"><span></span> OBSERVABILIDAD WEB</p><h1>HTTP Status Desk<span>.</span></h1><p>Encuentra qué rutas fallan o se ralentizan en un registro HTTP. Todo se calcula en este navegador, sin enviar datos.</p></section>
+<section class="panel dashboard" aria-labelledby="results-heading">
+<div class="paneltop"><div><p class="kicker">01 / RESUMEN</p><h2 id="results-heading">Pulso del registro</h2></div><span class="chip" id="source">DATOS DE EJEMPLO</span></div>
+<div class="metrics"><article><p>Peticiones</p><strong id="total">—</strong><small>filas válidas</small></article><article class="error-card"><p>Errores 5xx</p><strong id="errors">—</strong><small id="rate">del total</small></article><article><p>Latencia p95</p><strong id="latency">—</strong><small>percentil de respuesta</small></article></div>
+<div class="distribution"><h3>Códigos de respuesta</h3><div id="bar" class="bar" aria-hidden="true"></div><ul id="legend" class="legend"></ul></div>
+</section>
+<section class="panel routes" aria-labelledby="routes-heading">
+<div class="paneltop"><div><p class="kicker">02 / DIAGNÓSTICO</p><h2 id="routes-heading">Rutas a revisar</h2></div><div class="filter"><label for="filter">Filtrar ruta</label><input id="filter" type="search" placeholder="/api/pedidos" maxlength="256"></div></div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Tabla de rutas"><table><thead><tr><th scope="col">Método y ruta</th><th scope="col">Peticiones</th><th scope="col">Errores 5xx</th><th scope="col">p95</th></tr></thead><tbody id="route-rows"></tbody></table></div>
+</section>
+<section class="panel paste" aria-labelledby="paste-heading">
+<div class="paneltop"><div><p class="kicker">03 / ENTRADA</p><h2 id="paste-heading">Prueba tus datos</h2></div></div>
+<label for="raw">Registro en texto plano</label><p id="format">Una petición por línea: <code>GET /api/productos 200 88</code> (último campo en ms). Usa datos ficticios o anonimizados.</p>
+<textarea id="raw" aria-describedby="format" rows="6" maxlength="150000" spellcheck="false"></textarea>
+<div class="actions"><button id="analyze" type="button">Analizar registro</button><button id="sample" type="button" class="secondary">Cargar ejemplo</button></div>
+<p id="message" aria-live="polite" role="status"></p>
+</section>
+</main><footer>HTTP STATUS DESK <span>HTML / CSS / JAVASCRIPT</span></footer>
+</body></html>
