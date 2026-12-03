@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Diez proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Once proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -12,7 +12,8 @@ Diez proyectos independientes con guía de ejecución, datos de ejemplo y prueba
 | [CSV Preflight](csv-preflight/) | Valida archivos CSV de inventario y localiza incidencias por línea sin subir archivos | JavaScript, HTML, CSS |
 | [JSON Fixture Diff](json-fixture-diff/) | Compara respuestas JSON locales y señala cambios por ruta | Python, JSON |
 | [HTTP Status Desk](http-status-desk/) | Analiza registros HTTP locales y compara errores 5xx y latencia p95 por ruta | JavaScript, HTML, CSS |
-| [Join Lens](join-lens/) | Visualiza las coincidencias, los NULL y las claves duplicadas de cuatro tipos de JOIN | JavaScript, SQL, SQLite en pruebas |
+| [Join Lens](join-lens/) | Visualiza las coincidencias, los NULL y las claves duplicadas de cuatro tipos de JOIN | JavaScript, SQL, SQLite en pruebas || [Responsive Overflow QA](responsive-overflow-qa/) | Compara el desborde de documento y el scroll interno de una tabla en tres tamaños | HTML, CSS, JavaScript |
+
 | [Focus Route](focus-route/) | Compara el orden visual y el orden del teclado con una maqueta y su corrección | HTML, CSS Grid, JavaScript |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto. Los diez proyectos se pueden ejecutar localmente sin instalar dependencias de aplicación.

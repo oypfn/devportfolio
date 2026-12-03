@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#141c28"><title>Responsive Overflow QA</title><link rel="stylesheet" href="./style.css"><script type="module" src="./app.mjs"></script></head>
+<body>
+<a href="#matrix" class="skip">Saltar a los resultados</a>
+<header class="wrap top"><div class="brand"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32"><rect x="1" y="1" width="30" height="30" rx="8" fill="#b9f5d0"/><path d="M8 9v14m16-14v14M11 16h10m-7-3-3 3 3 3m4-6 3 3-3 3" fill="none" stroke="#1b3441" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg> Overflow QA <span>LAB 01</span></div><a href="#metodo">Qué comprobamos ↗</a></header>
+<main class="wrap">
+ <section class="hero"><p class="kicker"><span></span> CONTROL DE CALIDAD RESPONSIVE</p><h1>¿Se desborda<br>la <em>página</em> o la <em>tabla</em>?</h1><p>Una tabla puede tener su propio scroll. Lo que buscamos es el elemento que empuja todo el documento fuera del ancho visible.</p></section>
+ <section class="matrix" id="matrix" aria-labelledby="matrix-title">
+  <div class="section-top"><div><p class="label">CASO / INVENTARIO</p><h2 id="matrix-title">La misma página, tres anchos</h2></div><span class="live" id="probe-status" role="status">Midiendo CSS real…</span></div>
+  <div class="cards" id="cards" aria-label="Resultados por ancho"></div>
+  <div class="matrix-foot"><p>Las cifras se leen del documento y de la tabla, en píxeles CSS.</p><button id="export" type="button" disabled>Descargar informe <span aria-hidden="true">↓</span></button></div>
+ </section>
+ <section class="inspector" aria-labelledby="inspector-title">
+  <div class="section-top"><div><p class="label">INSPECTOR / COMPARADOR</p><h2 id="inspector-title">Encuentra el elemento que se sale</h2></div><div class="pills" role="group" aria-label="Versión de la vista"><button type="button" data-mode="before" aria-pressed="true">Antes</button><button type="button" data-mode="after" aria-pressed="false">Corregido</button></div></div>
+  <div class="inspection-grid"><div class="preview-shell"><div class="screen-info"><span id="screen-label">Vista de inventario</span><span id="screen-scale" aria-hidden="true"></span></div><div aria-label="Vista previa del inventario" id="preview"></div></div>
+  <aside class="evidence" aria-labelledby="evidence-title"><p class="label">LECTURA DEL CASO</p><h3 id="evidence-title">Midiendo el diseño…</h3><p id="evidence-detail"></p><ul id="evidence-list"></ul><div class="evidence-notice"><strong>La tabla se conserva</strong><p>Su desborde está contenido. No lo contamos como un fallo del documento.</p></div></aside></div>
+ </section>
+ <section id="metodo" class="method"><p class="label">QUÉ COMPROBAMOS</p><h2>Dos medidas, dos decisiones.</h2><p><strong>Página:</strong> comparamos el ancho visible con el ancho desplazable del documento. <strong>Tabla:</strong> comparamos el ancho visible con el ancho desplazable de su contenedor. La línea discontinua marca el borde visible de la vista previa; el rosa señala la barra de filtros candidata a salirse.</p><p>El inventario es un ejemplo controlado. No se cargan sitios externos ni se certifica que un sitio sea responsive o accesible.</p></section>
+ <div id="probe-bank" class="probe-bank" aria-hidden="true" inert></div>
+</main>
+<footer class="wrap footer">Responsive Overflow QA · Caso de demostración, sin datos reales.</footer>
+</body></html>

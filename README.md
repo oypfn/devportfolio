@@ -25,6 +25,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [HTTP Status Desk](projects/http-status-desk/) | Summarizes local HTTP logs and compares 5xx errors and p95 latency by route | JavaScript, HTML, CSS |
 | [Join Lens](projects/join-lens/) | Shows where each SQL JOIN result comes from, including duplicates and NULL keys | JavaScript, SQL, SQLite tests |
 | [Focus Route](projects/focus-route/) | Compares actual keyboard focus against visual order in two checkout examples | HTML, CSS Grid, JavaScript |
+| [Responsive Overflow QA](projects/responsive-overflow-qa/) | Detects page-level overflow separately from intended table scrolling | HTML, CSS, JavaScript |
 
 Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

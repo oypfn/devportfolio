@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Inventario de muestra</title><link rel="stylesheet" href="./fixture.css"><script src="./fixture.js" defer></script></head>
+<body>
+<main class="inventory">
+ <header><span class="inventory-label">ALMACÉN / DEMO</span><h1>Inventario</h1><p>Revisión de existencias por ubicación</p></header>
+ <section class="toolbar" data-probe="toolbar" aria-label="Filtros de inventario"><span class="field">Buscar referencia</span><span class="field">Todas las zonas</span><span class="mock-button">Exportar CSV</span></section>
+ <section aria-labelledby="stock-heading"><h2 id="stock-heading">Existencias por zona</h2><div class="table-scroll" data-local-scroll role="region" aria-label="Tabla desplazable de existencias" tabindex="0">
+ <table><thead><tr><th scope="col">Referencia</th><th scope="col">Producto</th><th scope="col">Pasillo</th><th scope="col">En stock</th><th scope="col">Estado</th></tr></thead><tbody><tr><th scope="row">BOX-01</th><td>Caja de envío</td><td>A-04</td><td>12</td><td>Disponible</td></tr><tr><th scope="row">LAB-16</th><td>Rollo de etiquetas</td><td>B-02</td><td>4</td><td>Stock bajo</td></tr><tr><th scope="row">ENV-08</th><td>Sobre acolchado</td><td>C-07</td><td>21</td><td>Disponible</td></tr></tbody></table>
+ </div></section>
+ <p class="fixture-note">La tabla admite desplazamiento dentro de su propio contenedor.</p>
+</main>
+</body>
+</html>
