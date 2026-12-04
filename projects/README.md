@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Trece proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Catorce proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -17,5 +17,6 @@ Trece proyectos independientes con guía de ejecución, datos de ejemplo y prueb
 | [Focus Route](focus-route/) | Compara el orden visual y el orden del teclado con una maqueta y su corrección | HTML, CSS Grid, JavaScript |
 | [Search Race Lab](search-race-lab/) | Reproduce respuestas de búsqueda fuera de orden y compara el resultado con y sin protección | JavaScript, HTML, CSS |
 | [Corte de expedición](dispatch-cutoff-calendar/) | Calcula la fecha de salida según la hora de corte y los cierres de almacén | JavaScript, HTML, CSS |
+| [Recepción Delta](receiving-delta/) | Concilia pedidos y recuentos en CSV, JSON o XML sin modificar existencias | Python, HTTP, JavaScript |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

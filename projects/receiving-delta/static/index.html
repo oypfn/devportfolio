@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Recepción Delta · Conciliación de inventario</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <strong><span class="mark" aria-hidden="true">Δ</span> Recepción Delta</strong>
+      <span class="meta">Inventario · Solo lectura</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow">01 / CONTROL DE RECEPCIÓN</p>
+      <h1>¿Llegó todo lo esperado?</h1>
+      <p>Compara dos listados por SKU, aunque cada uno venga en un formato distinto. Revisa las diferencias sin modificar el inventario.</p>
+    </section>
+    <form id="compare-form">
+      <div class="inputs">
+        <fieldset>
+          <legend><span class="number">01</span> Pedido esperado</legend>
+          <div class="format">
+            <label for="expected-format">Formato</label>
+            <select id="expected-format" name="expected-format">
+              <option value="csv">CSV</option><option value="json" selected>JSON</option><option value="xml">XML</option>
+            </select>
+          </div>
+          <label class="sr-only" for="expected-text">Contenido del pedido esperado</label>
+          <textarea id="expected-text" name="expected-text" rows="5" spellcheck="false" maxlength="32000" aria-describedby="expected-error"></textarea>
+          <p class="field-error" id="expected-error" hidden></p>
+        </fieldset>
+        <fieldset>
+          <legend><span class="number">02</span> Recuento recibido</legend>
+          <div class="format">
+            <label for="received-format">Formato</label>
+            <select id="received-format" name="received-format">
+              <option value="csv" selected>CSV</option><option value="json">JSON</option><option value="xml">XML</option>
+            </select>
+          </div>
+          <label class="sr-only" for="received-text">Contenido del recuento recibido</label>
+          <textarea id="received-text" name="received-text" rows="5" spellcheck="false" maxlength="32000" aria-describedby="received-error"></textarea>
+          <p class="field-error" id="received-error" hidden></p>
+        </fieldset>
+      </div>
+      <div class="actions">
+        <button type="submit" class="primary">Comparar inventario</button>
+        <button type="button" class="secondary" id="load-example">Cargar ejemplo</button>
+        <span class="demo" id="demo-tag" hidden>Datos de demostración</span>
+      </div>
+      <p class="status" id="status" role="status" aria-atomic="true"></p>
+    </form>
+    <section class="results" id="results" aria-labelledby="results-title" hidden>
+      <div class="result-heading">
+        <div>
+          <p class="eyebrow">02 / CONCILIACIÓN</p>
+          <h2 id="results-title">Diferencias por SKU</h2>
+        </div>
+        <p>Δ = recibido − esperado</p>
+      </div>
+      <ul class="stats" id="stats">
+        <li class="stat cambio"><strong id="stat-cambio">0</strong><span>Con cambio</span></li>
+        <li class="stat falta"><strong id="stat-falta">0</strong><span>No recibidos</span></li>
+        <li class="stat nuevo"><strong id="stat-nuevo">0</strong><span>Nuevos</span></li>
+        <li class="stat igual"><strong id="stat-igual">0</strong><span>Sin cambio</span></li>
+      </ul>
+      <table>
+        <caption class="sr-only">Reconciliación por referencia</caption>
+        <thead><tr><th scope="col">SKU</th><th scope="col">Pedido</th><th scope="col">Recibido</th><th scope="col">Δ</th><th scope="col">Estado</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p id="empty" class="empty" hidden>No hay referencias en ninguno de los dos documentos.</p>
+      <p class="footnote">«—» indica ausencia de la referencia. Un 0 indica una referencia presente con cantidad cero.</p>
+    </section>
+    <noscript><p>Activa JavaScript para usar el formulario de comparación.</p></noscript>
+  </main>
+</body>
+</html>
