@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Comprueba qué día sale un pedido según la hora de corte y el calendario del almacén.">
+  <title>Corte de expedición</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="mast">
+      <span class="brand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7l9-4 9 4v10l-9 4-9-4V7Z"/><path d="m3 7 9 4 9-4M12 11v10M7.5 5l9 4"/></svg> LOGÍSTICA / 01</span>
+      <span class="zone"><i></i> Europe/Madrid</span>
+    </header>
+    <section class="intro" aria-labelledby="title">
+      <span class="eyebrow">SIMULADOR DE DESPACHO</span>
+      <h1 id="title">Corte de expedición</h1>
+      <p>Un minuto puede cambiar el día de salida. Comprueba qué fecha puedes comunicar al cliente.</p>
+    </section>
+    <div class="workspace">
+      <section class="panel config" aria-labelledby="config-title">
+        <h2 id="config-title">Regla del almacén</h2>
+        <p class="muted hint">Lunes a viernes · corte no incluido</p>
+        <form id="policy" novalidate>
+          <div class="fields">
+            <label for="date">Fecha del pedido</label>
+            <input id="date" name="date" type="date" min="2000-01-01" max="2099-12-31" required>
+            <div class="time-fields">
+              <div><label for="time">Hora del pedido</label><input id="time" name="time" type="time" required></div>
+              <div><label for="cutoff">Hora de corte</label><input id="cutoff" name="cutoff" type="time" required></div>
+            </div>
+            <label for="closures">Cierres de empresa <span class="optional">opcional</span></label>
+            <textarea id="closures" name="closures" rows="2" maxlength="2000" spellcheck="false" aria-describedby="closure-hint" placeholder="AAAA-MM-DD"></textarea>
+            <small id="closure-hint">Una fecha por línea. Ejemplos ficticios.</small>
+          </div>
+          <p id="error" class="error" role="alert" hidden></p>
+          <div class="actions">
+            <button type="submit">Calcular salida <span aria-hidden="true">→</span></button>
+            <button id="reset" type="button" class="quiet">Restablecer ejemplo</button>
+          </div>
+        </form>
+      </section>
+      <section class="panel report" aria-labelledby="report-title">
+        <div class="report-head">
+          <div><span class="eyebrow">EL MINUTO DECISIVO</span><h2 id="report-title">Antes y en el corte</h2></div>
+          <span class="cutoff" id="cutoff-chip"></span>
+        </div>
+        <div class="results" id="comparison"></div>
+        <div class="decision" id="decision" role="status" aria-atomic="true"></div>
+        <div id="route">
+          <h3>Calendario del pedido simulado</h3>
+          <ol class="timeline" id="timeline"></ol>
+        </div>
+      </section>
+    </div>
+    <footer>Datos de ejemplo, no calendario oficial. La fecha indica expedición, no entrega.</footer>
+    <noscript>Activa JavaScript para calcular la fecha de salida.</noscript>
+  </main>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Doce proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Trece proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -16,5 +16,6 @@ Doce proyectos independientes con guía de ejecución, datos de ejemplo y prueba
 | [Responsive Overflow QA](responsive-overflow-qa/) | Compara el desborde de documento y el scroll interno de una tabla en tres tamaños | HTML, CSS, JavaScript |
 | [Focus Route](focus-route/) | Compara el orden visual y el orden del teclado con una maqueta y su corrección | HTML, CSS Grid, JavaScript |
 | [Search Race Lab](search-race-lab/) | Reproduce respuestas de búsqueda fuera de orden y compara el resultado con y sin protección | JavaScript, HTML, CSS |
+| [Corte de expedición](dispatch-cutoff-calendar/) | Calcula la fecha de salida según la hora de corte y los cierres de almacén | JavaScript, HTML, CSS |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
