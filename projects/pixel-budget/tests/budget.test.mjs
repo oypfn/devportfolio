@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {fit,budget,validateFile} from '../budget.mjs';
+test('horizontal',()=>assert.deepEqual(fit(1600,900,960),[960,540]));
+test('vertical',()=>assert.deepEqual(fit(900,1600,960),[540,960]));
+test('no upscale',()=>assert.deepEqual(fit(84,38,100),[84,38]));
+test('never zero',()=>assert.deepEqual(fit(1000,1,100),[100,1]));
+test('invalid dimensions',()=>assert.throws(()=>fit(1,0,30)));
+test('budget is inclusive and binary KiB',()=>assert.deepEqual(budget(2048,1024,1),{fits:true,delta:0,saved:1024,percent:50}));
+test('one byte over fails',()=>assert.equal(budget(2048,1025,1).fits,false));
+test('larger output reported correctly',()=>assert.equal(budget(1024,1536,2).percent,-50));
+test('invalid budgets',()=>assert.throws(()=>budget(1024,1024,0)));
+test('valid PNG, JPEG, and WebP',()=>['png','jpeg','webp'].forEach(x=>assert.doesNotThrow(()=>validateFile({type:'image/'+x,size:3}))));
+test('reject SVG and empty selection',()=>[null,{type:'image/svg+xml',size:10}].forEach(x=>assert.throws(()=>validateFile(x))));
+test('file size has inclusive ceiling and no empty file',()=>{assert.doesNotThrow(()=>validateFile({type:'image/png',size:20*1024*1024}));for(const size of [0,20*1024*1024+1])assert.throws(()=>validateFile({type:'image/png',size}));});
