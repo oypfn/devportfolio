@@ -1,0 +1,11 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Migración en seco</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><span>SQLITE / LAB DE DATOS</span><h1>Migración en seco</h1><p>Ensaya una columna nueva y un índice único sin tocar los datos originales.</p></header>
+<div class="controls"><div><strong>Normalizar referencias de producto</strong><small>Quitar espacios · Pasar a mayúsculas · Bloquear colisiones</small></div><div class="buttons"><button id="clean" aria-pressed="true">Sin conflictos</button><button id="conflict" aria-pressed="false">Con duplicado</button></div></div>
+<p id="status" role="status">Cargando ensayo…</p>
+<section class="stages" aria-label="Estados de la base de datos"><div><h2>1 / Antes</h2><p id="before"></p></div><div><h2>2 / En transacción</h2><p id="during"></p></div><div><h2>3 / Después</h2><p id="after"></p></div></section>
+<section class="table" aria-label="Referencias"><h2>Filas de ejemplo</h2><table><thead><tr><th>ID</th><th>Referencia original</th><th>Normalizada</th><th>Control</th></tr></thead><tbody id="rows"></tbody></table></section>
+<footer>Base de demostración en memoria. Cada ejecución empieza de cero. La interfaz nunca confirma cambios.</footer>
+</main><script type="module" src="app.js"></script>
+</html>

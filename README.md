@@ -30,6 +30,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Corte de expedición](projects/dispatch-cutoff-calendar/) | Calculates the dispatch date from cutoff time and warehouse closures | JavaScript, HTML, CSS |
 | [Recepción Delta](projects/receiving-delta/) | Reconciles expected and received inventory from CSV, JSON or XML | Python, HTTP, JavaScript |
 | [Píxel a presupuesto](projects/pixel-budget/) | Compares an image with its WebP output against a byte budget without uploading it | JavaScript, Canvas, HTML, CSS |
+| [Migración en seco](projects/sqlite-dry-run/) | Tests a new SQLite column and unique index, detects collisions and rolls back | Python, SQLite, JavaScript |
 
 Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Quince proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Dieciséis proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -19,5 +19,6 @@ Quince proyectos independientes con guía de ejecución, datos de ejemplo y prue
 | [Corte de expedición](dispatch-cutoff-calendar/) | Calcula la fecha de salida según la hora de corte y los cierres de almacén | JavaScript, HTML, CSS |
 | [Recepción Delta](receiving-delta/) | Concilia pedidos y recuentos en CSV, JSON o XML sin modificar existencias | Python, HTTP, JavaScript |
 | [Píxel a presupuesto](pixel-budget/) | Compara una imagen con una salida WebP y verifica su presupuesto de bytes sin subirla | JavaScript, Canvas, HTML, CSS |
+| [Migración en seco](sqlite-dry-run/) | Ensaya una columna y un índice único en SQLite, con detección de colisiones y reversión | Python, SQLite, JavaScript |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
