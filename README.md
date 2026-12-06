@@ -31,6 +31,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Recepción Delta](projects/receiving-delta/) | Reconciles expected and received inventory from CSV, JSON or XML | Python, HTTP, JavaScript |
 | [Píxel a presupuesto](projects/pixel-budget/) | Compares an image with its WebP output against a byte budget without uploading it | JavaScript, Canvas, HTML, CSS |
 | [Migración en seco](projects/sqlite-dry-run/) | Tests a new SQLite column and unique index, detects collisions and rolls back | Python, SQLite, JavaScript |
+| [Precio por unidad](projects/unit-price-check/) | Compares package prices per kilo or liter using exact arithmetic | JavaScript, HTML, CSS |
 
 Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

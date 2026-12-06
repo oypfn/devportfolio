@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {compare,decimal,normalize,euros} from '../compare.mjs';
+const a={price:'2,49',quantity:'450',unit:'g',packs:'1'};
+const b={price:'3,29',quantity:'350',unit:'g',packs:'2'};
+test('synthetic offer changes winner after normalization',()=>assert.deepEqual(compare(a,b),{winner:'b',unit:'kg',a:553n,b:470n,aMilli:450000n,bMilli:700000n,percentTenths:151n}));
+test('kg g and mixed pack lengths compare exactly',()=>assert.equal(compare(a,{...a,quantity:'0,225',unit:'kg',packs:'2'}).winner,'equal'));
+test('liters and milliliters compare exactly',()=>assert.equal(compare({...a,quantity:'1.2',unit:'l'},{...a,quantity:'1200',unit:'ml'}).unit,'L'));
+test('reversed comparison yields the same relative gap',()=>assert.equal(compare(b,a).percentTenths,151n));
+test('exact comparison can distinguish equal rounded prices',()=>assert.deepEqual([compare({...a,price:'1',quantity:'3001'}, {...a,price:'1',quantity:'3000'}).winner,compare({...a,price:'1',quantity:'3001'}, {...a,price:'1',quantity:'3000'}).a],['a',33n]));
+test('free pack gives full savings without divide by zero',()=>assert.equal(compare({...a,price:'0'},b).percentTenths,1000n));
+test('two free packs tie',()=>assert.equal(compare({...a,price:'0'},{...b,price:'0'}).winner,'equal'));
+test('incompatible dimensions stop',()=>assert.throws(()=>compare(a,{...b,unit:'ml'}),/peso/));
+test('zero quantity and unsupported units rejected',()=>{assert.throws(()=>normalize({...a,quantity:'0'}),/cero/);assert.throws(()=>normalize({...a,unit:'lb'}),/Unidad/);});
+test('bad price precision, ambiguous punctuation, notation rejected',()=>{for(const bad of ['1.235','1,200.20','1e2','-1',''])assert.throws(()=>decimal(bad,2,'Precio'));});
+test('count bounds and formatted fractional amounts',()=>{for(const packs of ['0','1000','2.1','-2'])assert.throws(()=>normalize({...a,packs}));assert.equal(euros(7n),'0,07 €');});
