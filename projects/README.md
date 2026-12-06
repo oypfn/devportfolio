@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Diecisiete proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Dieciocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -21,5 +21,6 @@ Diecisiete proyectos independientes con guía de ejecución, datos de ejemplo y 
 | [Píxel a presupuesto](pixel-budget/) | Compara una imagen con una salida WebP y verifica su presupuesto de bytes sin subirla | JavaScript, Canvas, HTML, CSS |
 | [Migración en seco](sqlite-dry-run/) | Ensaya una columna y un índice único en SQLite, con detección de colisiones y reversión | Python, SQLite, JavaScript |
 | [Precio por unidad](unit-price-check/) | Compara formatos de compra por kilo o litro con aritmética exacta | JavaScript, HTML, CSS |
+| [Horas sin duplicar](shift-break-union/) | Calcula la duración de un turno nocturno sin descontar pausas solapadas dos veces | JavaScript, HTML, CSS |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

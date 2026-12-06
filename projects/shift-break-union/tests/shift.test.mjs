@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {calculate,minute,clock,duration} from '../shift.mjs';
+test('overlapping pauses counted once overnight',()=>assert.deepEqual(calculate('22:00','06:00',[['01:50','02:15'],['02:05','02:30']]),{start:1320,end:1800,total:480,paused:40,net:440,avoided:10,merged:[[1550,1590]],nextDay:true}));
+test('order independence',()=>assert.deepEqual(calculate('22:00','06:00',[['02:05','02:30'],['01:50','02:15']]).merged,[[1550,1590]]));
+test('pause crosses midnight',()=>assert.equal(calculate('22:00','06:00',[['23:50','00:20']]).paused,30));
+test('separate pauses kept as separate spans',()=>assert.equal(calculate('08:00','15:00',[['09:00','09:15'],['12:00','12:20']]).merged.length,2));
+test('adjoining pauses combined',()=>assert.equal(calculate('08:00','15:00',[['09:00','09:15'],['09:15','09:20']]).merged.length,1));
+test('nested and duplicate spans contribute only once',()=>assert.equal(calculate('08:00','15:00',[['09:00','10:00'],['09:05','09:15'],['09:00','10:00']]).paused,60));
+test('no breaks',()=>assert.equal(calculate('08:00','15:00',[]).net,420));
+test('pause can cover full interval',()=>assert.equal(calculate('22:00','06:00',[['22:00','06:00']]).net,0));
+test('rejects breaks outside shift and backwards break',()=>{for(const br of [['07:55','08:20'],['14:55','15:01'],['14:00','13:25'],['12:00','12:00']])assert.throws(()=>calculate('08:00','15:00',[br]),/Pausa 1/);});
+test('equal clocks and invalid 24h strings rejected',()=>{assert.throws(()=>calculate('09:00','09:00',[]),/coincidir/);for(const bad of ['24:00','12:60','7:05',''])assert.throws(()=>minute(bad));});
+test('human readable display',()=>{assert.equal(clock(1440),'00:00 (+1)');assert.equal(duration(440),'7 h 20 min');});
