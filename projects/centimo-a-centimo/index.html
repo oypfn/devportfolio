@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Reparte un descuento entre líneas sin perder céntimos."><title>Céntimo a céntimo</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<header><div class="eyebrow"><span class="mark" aria-hidden="true">¢</span> DEMO DE E-COMMERCE <span class="local">PROCESADO LOCAL</span></div><h1>Céntimo a céntimo</h1><p>Un descuento para todo el pedido. Un reparto por producto que cuadra con el total.</p></header>
+<div class="work">
+<section class="panel input-panel" aria-labelledby="pedido"><div class="kicker">01 / ENTRADA</div><h2 id="pedido">Pedido</h2><p>Introduce el precio total de cada línea.</p>
+<form id="form" novalidate><div id="rows"></div><button id="add" type="button" class="secondary">+ Añadir producto</button>
+<label class="coupon">Descuento del pedido (€)<input id="discount" type="text" inputmode="decimal" maxlength="10" value="1,00"></label>
+<div class="buttons"><button type="submit">Repartir descuento</button><button type="button" class="secondary" id="reset">Restaurar ejemplo</button></div><p id="error" role="alert" hidden></p></form></section>
+<section class="panel output" aria-labelledby="reparto"><div class="kicker">02 / RESULTADO</div><h2 id="reparto">Reparto exacto</h2><p id="result-status" class="sr" role="status"></p><div id="result"></div></section>
+</div>
+<aside><strong>La regla:</strong> se asignan primero los céntimos enteros y luego los que sobran a las líneas con mayor resto. En empate, decide el orden del pedido.</aside>
+</main><script type="module" src="./app.mjs"></script></body></html>

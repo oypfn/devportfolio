@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Diecinueve proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Veinte proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -23,5 +23,6 @@ Diecinueve proyectos independientes con guía de ejecución, datos de ejemplo y 
 | [Precio por unidad](unit-price-check/) | Compara formatos de compra por kilo o litro con aritmética exacta | JavaScript, HTML, CSS |
 | [Horas sin duplicar](shift-break-union/) | Calcula la duración de un turno nocturno sin descontar pausas solapadas dos veces | JavaScript, HTML, CSS |
 | [Corte UTF-8](utf8-grapheme-budget/) | Ajusta texto a un límite de bytes sin partir grafemas ni emojis | JavaScript, HTML, CSS |
+| [Céntimo a céntimo](centimo-a-centimo/) | Reparte un descuento entre líneas sin perder céntimos al redondear | JavaScript, HTML, CSS |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
