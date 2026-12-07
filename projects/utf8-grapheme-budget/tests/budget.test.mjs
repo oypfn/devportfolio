@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {bytes,measure} from '../budget.mjs';
+test('cuenta ASCII, euro, árabe y emoji en UTF-8',()=>{assert.equal(bytes('A€ع😀'),10)});
+test('prefijo exacto para ASCII',()=>{assert.equal(measure('ABC',2).prefix,'AB')});
+test('límite exacto incluye todo',()=>{assert.equal(measure('Café',5).prefix,'Café')});
+test('no separa emoji con variante de piel y ZWJ',()=>{assert.equal(bytes('👩🏽‍💻'),15);assert.equal(measure('A👩🏽‍💻B',15).prefix,'A')});
+test('ni corta una bandera por la mitad',()=>{assert.equal(measure('🇪🇸!',7).prefix,'')});
+test('no omite una unidad para añadir texto posterior',()=>{assert.equal(measure('A€B',2).prefix,'A')});
+test('el modo NFC puede liberar un byte',()=>{let raw='Cafe\u0301';assert.equal(measure(raw,5).prefix,'Caf');assert.equal(measure(raw,5,true).prefix,'Café')});
+test('conserva el original en el modo por defecto',()=>{let raw='e\u0301';assert.equal(measure(raw,3).prefix,raw)});
+test('límite cero, texto vacío y límites erróneos',()=>{assert.equal(measure('AB',0).used,0);assert.equal(measure('',24).remaining,24);for(const n of [-1,1.2,Infinity,100001]) assert.throws(()=>measure('A',n),RangeError)});
+test('el ejemplo muestra por qué se deja margen libre',()=>{let m=measure('Pedido listo 👩🏽‍💻 café',24);assert.equal(m.total,34);assert.equal(m.used,13);assert.equal(m.excess,10);assert.equal(m.remaining,11);assert.equal(m.graphemes.find(g=>g.segment==='👩🏽‍💻').size,15)});
+test('conserva el salto CRLF como una sola unidad',()=>{assert.equal(measure('A\r\nB',2).prefix,'A')});
+test('maneja un sustituto suelto como tres bytes de reemplazo',()=>{assert.equal(bytes('\ud800'),3);assert.equal(measure('\ud800',2).used,0)});

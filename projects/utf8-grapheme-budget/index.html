@@ -1,0 +1,25 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Corte UTF-8</title><link rel="stylesheet" href="style.css"></head><body>
+<main id="capture">
+  <header><span class="eyebrow">UTILIDAD WEB · TEXTO Y DATOS</span><h1>Corte UTF-8</h1><p class="lead">Encaja texto en un límite de bytes sin partir letras compuestas ni emojis.</p></header>
+  <div class="grid">
+    <section class="panel" aria-labelledby="input-title"><h2 id="input-title">01 / Entrada</h2>
+      <label for="source">Texto original</label><textarea id="source" rows="3" maxlength="4000" spellcheck="false">Pedido listo 👩🏽‍💻 café</textarea>
+      <div class="options"><label for="limit">Límite en bytes <input id="limit" type="number" min="0" max="100000" step="1" value="24"></label>
+      <label class="check"><input id="nfc" type="checkbox"> Normalizar a NFC</label></div>
+      <div class="toolbar" aria-label="Ejemplos"><button id="sample" type="button">Emoji compuesto</button><button id="accent" type="button">Acento combinado</button></div>
+      <p class="hint">Todo se calcula en el navegador; no se guarda ni se envía el texto.</p>
+    </section>
+    <section class="panel result" aria-labelledby="result-title"><h2 id="result-title">02 / Resultado</h2>
+      <p id="status" class="status" role="status"></p>
+      <dl class="stats"><div><dt>Original</dt><dd id="total">–</dd></div><div><dt>Prefijo válido</dt><dd id="used">–</dd></div><div><dt>Margen libre</dt><dd id="left">–</dd></div></dl>
+      <label for="prefix">Texto que cabe</label><textarea id="prefix" readonly rows="2"></textarea>
+      <div class="toolbar"><button id="copy" type="button">Copiar prefijo</button><span id="copy-status" role="status"></span></div>
+    </section>
+  </div>
+  <section class="panel legend-panel" aria-labelledby="detail-title">
+    <h2 id="detail-title">03 / Desglose por grafema</h2>
+    <p id="rule" class="hint">Al encontrar una unidad que no cabe, se conserva todo lo anterior y se descarta el resto.</p>
+    <ul class="units" id="units" aria-label="Grafemas y sus tamaños"></ul><p id="omitted" class="hint" hidden></p>
+  </section>
+  <footer>UTF-8 · TextEncoder + Intl.Segmenter · Sin dependencias</footer>
+</main><script type="module" src="app.mjs"></script></body></html>
