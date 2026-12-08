@@ -35,8 +35,9 @@ A responsive portfolio site to present selected software projects, technical int
 | [Horas sin duplicar](projects/shift-break-union/) | Calculates overnight shift duration without subtracting overlapping breaks twice | JavaScript, HTML, CSS |
 | [Corte UTF-8](projects/utf8-grapheme-budget/) | Fits text within a byte limit without splitting graphemes or emojis | JavaScript, HTML, CSS |
 | [Céntimo a céntimo](projects/centimo-a-centimo/) | Allocates an order discount across items without losing cents to rounding | JavaScript, HTML, CSS |
+| [Verified Restore](projects/restauracion-verificada/) | Rehearses a SQLite restore and verifies the recovered rows and order total | Python, SQLite |
 
-Each project has a Spanish setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
+Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
 ## Contact
 **Rayane Achou · Bilbao, Spain**
