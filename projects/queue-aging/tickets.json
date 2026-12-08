@@ -1,0 +1,7 @@
+[
+  {"id":"T-104","status":"open","createdAt":"2026-12-07T04:30:00Z"},
+  {"id":"T-108","status":"open","createdAt":"2026-12-07T08:00:00Z"},
+  {"id":"T-109","status":"open","createdAt":"2026-12-07T08:01:00Z"},
+  {"id":"T-101","status":"waiting-customer","createdAt":"2026-12-06T08:00:00Z"},
+  {"id":"T-099","status":"closed","createdAt":"2026-12-05T05:30:00Z"}
+]

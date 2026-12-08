@@ -37,6 +37,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Céntimo a céntimo](projects/centimo-a-centimo/) | Allocates an order discount across items without losing cents to rounding | JavaScript, HTML, CSS |
 | [Verified Restore](projects/restauracion-verificada/) | Rehearses a SQLite restore and verifies the recovered rows and order total | Python, SQLite |
 | [Tarifa sin sincronizar](projects/tarifa-sin-sincronizar/) | Distinguishes price mismatches from stale revisions when comparing published rates | Python, JSON |
+| [Queue Aging](projects/queue-aging/) | Flags open support tickets at an inclusive age threshold and separates closed and waiting tickets | Node.js, JSON |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
