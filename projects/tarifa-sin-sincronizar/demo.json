@@ -1,0 +1,13 @@
+{
+  "origen": [
+    {"hotel":"bruma","canal":"web","habitacion":"doble","fecha":"2027-01-16","moneda":"EUR","centimos":12000,"revision":7},
+    {"hotel":"bruma","canal":"web","habitacion":"suite","fecha":"2027-01-16","moneda":"EUR","centimos":18000,"revision":5},
+    {"hotel":"bruma","canal":"agencia","habitacion":"doble","fecha":"2027-01-16","moneda":"EUR","centimos":12500,"revision":3},
+    {"hotel":"bruma","canal":"web","habitacion":"doble","fecha":"2027-01-17","moneda":"EUR","centimos":11900,"revision":4}
+  ],
+  "publicado": [
+    {"hotel":"bruma","canal":"web","habitacion":"doble","fecha":"2027-01-16","moneda":"EUR","centimos":11000,"revision":6},
+    {"hotel":"bruma","canal":"web","habitacion":"suite","fecha":"2027-01-16","moneda":"EUR","centimos":17500,"revision":5},
+    {"hotel":"bruma","canal":"web","habitacion":"doble","fecha":"2027-01-17","moneda":"EUR","centimos":11900,"revision":4}
+  ]
+}

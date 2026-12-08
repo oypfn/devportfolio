@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Veintiún proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Veintidós proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -25,5 +25,6 @@ Veintiún proyectos independientes con guía de ejecución, datos de ejemplo y p
 | [Corte UTF-8](utf8-grapheme-budget/) | Ajusta texto a un límite de bytes sin partir grafemas ni emojis | JavaScript, HTML, CSS |
 | [Céntimo a céntimo](centimo-a-centimo/) | Reparte un descuento entre líneas sin perder céntimos al redondear | JavaScript, HTML, CSS |
 | [Verified Restore](restauracion-verificada/) | Ensaya una restauración SQLite y comprueba el importe y las filas recuperadas | Python, SQLite |
+| [Tarifa sin sincronizar](tarifa-sin-sincronizar/) | Distingue discrepancias de importe y revisiones atrasadas al comparar tarifas | Python, JSON |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

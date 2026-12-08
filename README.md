@@ -36,6 +36,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Corte UTF-8](projects/utf8-grapheme-budget/) | Fits text within a byte limit without splitting graphemes or emojis | JavaScript, HTML, CSS |
 | [Céntimo a céntimo](projects/centimo-a-centimo/) | Allocates an order discount across items without losing cents to rounding | JavaScript, HTML, CSS |
 | [Verified Restore](projects/restauracion-verificada/) | Rehearses a SQLite restore and verifies the recovered rows and order total | Python, SQLite |
+| [Tarifa sin sincronizar](projects/tarifa-sin-sincronizar/) | Distinguishes price mismatches from stale revisions when comparing published rates | Python, JSON |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
