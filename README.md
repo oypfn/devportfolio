@@ -39,6 +39,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Tarifa sin sincronizar](projects/tarifa-sin-sincronizar/) | Distinguishes price mismatches from stale revisions when comparing published rates | Python, JSON |
 | [Queue Aging](projects/queue-aging/) | Flags open support tickets at an inclusive age threshold and separates closed and waiting tickets | Node.js, JSON |
 | [Release Gates](projects/release-gates/) | Audits a release checklist and identifies prerequisites that block publication | Python, JSON |
+| [Celdas reservadas](projects/celdas-reservadas/) | Exports grouped CSV counts while suppressing cells below a threshold | Python, CSV |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

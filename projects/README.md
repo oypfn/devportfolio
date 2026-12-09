@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Veinticuatro proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Veinticinco proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -28,5 +28,6 @@ Veinticuatro proyectos independientes con guía de ejecución, datos de ejemplo 
 | [Tarifa sin sincronizar](tarifa-sin-sincronizar/) | Distingue discrepancias de importe y revisiones atrasadas al comparar tarifas | Python, JSON |
 | [Queue Aging](queue-aging/) | Marca incidencias abiertas al alcanzar el umbral y separa las cerradas y las que esperan al cliente | Node.js, JSON |
 | [Release Gates](release-gates/) | Audita una lista de comprobación y señala los requisitos que bloquean la publicación | Python, JSON |
+| [Celdas reservadas](celdas-reservadas/) | Exporta recuentos CSV y reserva las celdas que no alcanzan un umbral | Python, CSV |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
