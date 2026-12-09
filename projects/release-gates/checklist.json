@@ -1,0 +1,10 @@
+{
+  "checks": [
+    {"id": "publish-release", "state": "pending", "requires": ["smoke-test", "review-notes"]},
+    {"id": "build", "state": "passed", "requires": []},
+    {"id": "sync-catalog", "state": "failed", "requires": ["build"]},
+    {"id": "verify-prices", "state": "pending", "requires": ["sync-catalog"]},
+    {"id": "smoke-test", "state": "passed", "requires": ["verify-prices"]},
+    {"id": "review-notes", "state": "pending", "requires": ["build"]}
+  ]
+}
