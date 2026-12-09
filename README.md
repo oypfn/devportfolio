@@ -40,6 +40,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Queue Aging](projects/queue-aging/) | Flags open support tickets at an inclusive age threshold and separates closed and waiting tickets | Node.js, JSON |
 | [Release Gates](projects/release-gates/) | Audits a release checklist and identifies prerequisites that block publication | Python, JSON |
 | [Celdas reservadas](projects/celdas-reservadas/) | Exports grouped CSV counts while suppressing cells below a threshold | Python, CSV |
+| [Alt en contexto](projects/alt-en-contexto/) | Reviews image alt text and link names in five editable examples | JavaScript, HTML, CSS |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

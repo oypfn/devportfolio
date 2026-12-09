@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alt en contexto — Laboratorio de texto alternativo</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="eyebrow"><span aria-hidden="true">✦</span> LABORATORIO WEB · 01</p>
+      <h1>Alt en contexto</h1>
+      <p class="tagline">El mismo <code>alt=""</code> puede ser correcto en un adorno y dejar un enlace sin nombre.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="summary" aria-label="Resumen de la revisión" aria-live="polite">
+      <div><strong id="total" class="total">5</strong><span>casos de ejemplo</span></div>
+      <div><strong id="bad" class="bad">–</strong><span>con error</span></div>
+      <div><strong id="warn" class="warn">–</strong><span>con aviso</span></div>
+      <div><strong id="ok" class="ok">–</strong><span>sin hallazgos</span></div>
+    </section>
+    <div class="workspace">
+      <section class="panel cases" aria-labelledby="cases-heading">
+        <p class="eyebrow">01 · ELEGIR</p>
+        <h2 id="cases-heading">Casos</h2>
+        <div id="case-list" role="group" aria-label="Elige un caso"></div>
+        <button id="reset" type="button" class="reset">Restablecer ejemplos</button>
+      </section>
+      <section class="panel inspect" aria-labelledby="active-title">
+        <p class="eyebrow">02 · REVISAR</p>
+        <h2 id="active-title">Icono que abre la reserva</h2>
+        <p id="clue"></p>
+        <div class="findings" aria-live="polite">
+          <div class="finding-label">RESULTADO</div>
+          <ul id="finding"></ul>
+          <p id="name-preview"></p>
+        </div>
+        <div class="controls">
+          <div>
+            <label for="intent">Función de la imagen</label>
+            <select id="intent">
+              <option value="informativa">Informativa</option><option value="decorativa">Decorativa</option><option value="funcional">Funcional</option>
+            </select>
+          </div>
+          <div>
+            <label class="present"><input id="present" type="checkbox"> Incluir atributo alt</label>
+            <label for="alt" class="sr-only">Texto alternativo</label>
+            <input id="alt" type="text" placeholder='Vacío: alt=""' spellcheck="false">
+          </div>
+          <div id="link-row">
+            <label for="link-text">Texto visible del enlace</label>
+            <input id="link-text" type="text" placeholder="Sin texto visible" spellcheck="false">
+          </div>
+          <div id="label-row">
+            <label for="aria-label">aria-label del enlace</label>
+            <input id="aria-label" type="text" placeholder="Sin aria-label" spellcheck="false">
+          </div>
+        </div>
+        <div class="artifacts">
+          <div><p class="small-label">MAQUETA REAL</p><div id="preview"></div></div>
+          <div><p class="small-label">HTML</p><pre><code id="markup"></code></pre></div>
+        </div>
+      </section>
+    </div>
+    <p class="footer">Cinco ejemplos locales · revisión guiada; no sustituye una auditoría de accesibilidad.</p>
+  </main>
+</body>
+</html>
