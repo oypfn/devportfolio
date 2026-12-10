@@ -43,6 +43,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Alt en contexto](projects/alt-en-contexto/) | Reviews image alt text and link names in five editable examples | JavaScript, HTML, CSS |
 | [Pagination Drift Lab](projects/pagination-drift-lab/) | Compares offset and cursor pagination after a list changes | Node.js, JavaScript |
 | [Bultos sin exceso](projects/bultos-sin-exceso/) | Compares two parcel packing plans under a gross weight limit | Node.js, JSON |
+| [Timeline UTC](projects/timeline-utc/) | Orders multi-source incident events in UTC and flags inconsistent local times or offsets | Python, JSON Lines, zoneinfo |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

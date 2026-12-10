@@ -1,0 +1,3 @@
+{"source":"Dispatch API","event":"Replay complete","timestamp":"2026-10-25T02:08:00+01:00","zone":"Europe/Madrid"}
+{"source":"Edge gateway","event":"Retries begin","timestamp":"2026-10-25T02:55:00+02:00","zone":"Europe/Madrid"}
+{"source":"Status monitor","event":"Alert raised","timestamp":"2026-10-25T01:03:00Z","zone":"UTC"}
