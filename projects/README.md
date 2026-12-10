@@ -30,5 +30,6 @@ Veintiséis proyectos independientes con guía de ejecución, datos de ejemplo y
 | [Release Gates](release-gates/) | Audita una lista de comprobación y señala los requisitos que bloquean la publicación | Python, JSON |
 | [Celdas reservadas](celdas-reservadas/) | Exporta recuentos CSV y reserva las celdas que no alcanzan un umbral | Python, CSV |
 | [Alt en contexto](alt-en-contexto/) | Compara texto alternativo y nombres de enlace en cinco maquetas editables | JavaScript, HTML, CSS |
+| [Pagination Drift Lab](pagination-drift-lab/) | Compara paginación por posición y cursor cuando cambia una lista | Node.js, JavaScript |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

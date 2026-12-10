@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagination Drift Lab</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./styles.css">
+<script type="module" src="./app.mjs"></script></head>
+<body><main>
+<header><b>DATABASE / DEMOS</b><span>PAGE SIZE: 3 · SYNTHETIC TICKETS</span></header>
+<h1>Pagination Drift Lab</h1>
+<p class="intro">What happens when a list changes between page requests?</p>
+<div class="chooser" aria-label="Mutation scenario">
+<button type="button" data-mode="insert" aria-pressed="true">Insert ticket</button>
+<button type="button" data-mode="delete" aria-pressed="false">Delete ticket</button>
+<button type="button" data-mode="steady" aria-pressed="false">No change</button>
+</div>
+<section class="first" aria-labelledby="first-head"><div><h2 id="first-head">Page 1 · before the change</h2><p id="event"></p></div><div class="tokens" id="first"></div></section>
+<div class="compare">
+<section aria-labelledby="offset-head" class="path offset">
+<small>REQUEST 02 / POSITION</small><h2 id="offset-head">Offset</h2><p>Skip the first three rows in the current list.</p>
+<div class="tokens" id="offset"></div><p class="finding" id="issue"></p>
+</section>
+<section aria-labelledby="cursor-head" class="path cursor">
+<small>REQUEST 02 / LAST SEEN KEY</small><h2 id="cursor-head">Composite cursor</h2><p id="marker"></p>
+<div class="tokens" id="cursor"></div><p class="finding" id="benefit"></p>
+</section>
+</div>
+<p class="foot">Both requests see live data. A cursor gives a stable boundary, not a frozen snapshot.</p>
+<p id="announce" class="sr" role="status"></p>
+<noscript>Run the command-line demo or enable JavaScript.</noscript>
+</main></body></html>

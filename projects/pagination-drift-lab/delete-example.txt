@@ -1,0 +1,8 @@
+Already-seen ticket #105 is deleted
+  Page 1         #106  #105  #104
+  Offset page 2  #102  #101
+  Cursor page 2  #103  #102  #101
+  Repeated       (none)
+  Not on page 2  #103
+  Offset page 3  (none)
+
