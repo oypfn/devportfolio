@@ -31,5 +31,6 @@ Veintiséis proyectos independientes con guía de ejecución, datos de ejemplo y
 | [Celdas reservadas](celdas-reservadas/) | Exporta recuentos CSV y reserva las celdas que no alcanzan un umbral | Python, CSV |
 | [Alt en contexto](alt-en-contexto/) | Compara texto alternativo y nombres de enlace en cinco maquetas editables | JavaScript, HTML, CSS |
 | [Pagination Drift Lab](pagination-drift-lab/) | Compara paginación por posición y cursor cuando cambia una lista | Node.js, JavaScript |
+| [Bultos sin exceso](bultos-sin-exceso/) | Compara dos repartos de artículos entre cajas sin superar el peso bruto | Node.js, JSON |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

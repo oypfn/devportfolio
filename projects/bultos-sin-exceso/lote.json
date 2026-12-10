@@ -1,0 +1,8 @@
+{
+  "limite_g": 10000,
+  "caja_g": 400,
+  "articulos": [
+    { "codigo": "FILTRO", "unidades": 3, "peso_g": 3800 },
+    { "codigo": "BOMBA", "unidades": 3, "peso_g": 5800 }
+  ]
+}
