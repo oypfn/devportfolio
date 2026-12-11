@@ -1,0 +1,9 @@
+{
+  "apertura": ["09:00", "12:00"],
+  "tecnico": [["09:00", "10:05"]],
+  "cabina": [["10:35", "10:50"]],
+  "duracion": 30,
+  "preparacion": 10,
+  "limpieza": 10,
+  "paso": 5
+}

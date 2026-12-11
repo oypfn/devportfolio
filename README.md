@@ -45,6 +45,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Bultos sin exceso](projects/bultos-sin-exceso/) | Compares two parcel packing plans under a gross weight limit | Node.js, JSON |
 | [Timeline UTC](projects/timeline-utc/) | Orders multi-source incident events in UTC and flags inconsistent local times or offsets | Python, JSON Lines, zoneinfo |
 | [ETag Replay](projects/etag-replay/) | Measures conditional HTTP responses before and after a catalog change | Node.js, HTTP |
+| [Cita con margen](projects/cita-con-margen/) | Finds the first appointment that fits staff availability and room setup and cleanup | Python, JSON |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
