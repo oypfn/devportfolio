@@ -1,0 +1,10 @@
+{
+  "pedido": {"referencia": "ZUMO-01", "unidades": 7, "salida": "2026-12-11", "dias_minimos": 3},
+  "lotes": [
+    {"id": "A17", "referencia": "ZUMO-01", "entrada": "2026-12-02", "caducidad": "2026-12-26", "unidades": 6, "estado": "disponible"},
+    {"id": "B29", "referencia": "ZUMO-01", "entrada": "2026-12-05", "caducidad": "2026-12-14", "unidades": 4, "estado": "disponible"},
+    {"id": "C31", "referencia": "ZUMO-01", "entrada": "2026-12-06", "caducidad": "2026-12-20", "unidades": 3, "estado": "disponible"},
+    {"id": "D40", "referencia": "ZUMO-01", "entrada": "2026-12-07", "caducidad": "2026-12-13", "unidades": 5, "estado": "disponible"},
+    {"id": "E42", "referencia": "ZUMO-01", "entrada": "2026-12-08", "caducidad": "2026-12-15", "unidades": 2, "estado": "cuarentena"}
+  ]
+}

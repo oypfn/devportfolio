@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Veintisiete proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Veintiocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -35,5 +35,6 @@ Veintisiete proyectos independientes con guía de ejecución, datos de ejemplo y
 | [Timeline UTC](timeline-utc/) | Ordena sucesos de distintas zonas en UTC y detecta horas u offsets incompatibles | Python, JSON Lines, zoneinfo |
 | [ETag Replay](etag-replay/) | Mide respuestas HTTP condicionales antes y después de cambiar un catálogo | Node.js, HTTP |
 | [Cita con margen](cita-con-margen/) | Busca la primera cita que encaja con el técnico y los márgenes de preparación y limpieza de la cabina | Python, JSON |
+| [Lotes por caducidad](lotes-por-caducidad/) | Compara órdenes de preparación por entrada y caducidad excluyendo lotes no aptos | Python, JSON |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
