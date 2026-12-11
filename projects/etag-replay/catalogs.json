@@ -1,0 +1,32 @@
+{
+  "initial": {
+    "revision": 1,
+    "items": [
+      {
+        "sku": "TOTE-12",
+        "name": "Tool tote",
+        "stock": 7
+      },
+      {
+        "sku": "TAPE-48",
+        "name": "Packing tape",
+        "stock": 3
+      }
+    ]
+  },
+  "updated": {
+    "revision": 2,
+    "items": [
+      {
+        "sku": "TOTE-12",
+        "name": "Tool tote",
+        "stock": 8
+      },
+      {
+        "sku": "TAPE-48",
+        "name": "Packing tape",
+        "stock": 3
+      }
+    ]
+  }
+}

@@ -33,5 +33,6 @@ Veintiséis proyectos independientes con guía de ejecución, datos de ejemplo y
 | [Pagination Drift Lab](pagination-drift-lab/) | Compara paginación por posición y cursor cuando cambia una lista | Node.js, JavaScript |
 | [Bultos sin exceso](bultos-sin-exceso/) | Compara dos repartos de artículos entre cajas sin superar el peso bruto | Node.js, JSON |
 | [Timeline UTC](timeline-utc/) | Ordena sucesos de distintas zonas en UTC y detecta horas u offsets incompatibles | Python, JSON Lines, zoneinfo |
+| [ETag Replay](etag-replay/) | Mide respuestas HTTP condicionales antes y después de cambiar un catálogo | Node.js, HTTP |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
