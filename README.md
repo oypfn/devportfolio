@@ -47,6 +47,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [ETag Replay](projects/etag-replay/) | Measures conditional HTTP responses before and after a catalog change | Node.js, HTTP |
 | [Cita con margen](projects/cita-con-margen/) | Finds the first appointment that fits staff availability and room setup and cleanup | Python, JSON |
 | [Lotes por caducidad](projects/lotes-por-caducidad/) | Compares receipt-order and expiry-order picking plans while excluding ineligible lots | Python, JSON |
+| [The Last Seat](projects/the-last-seat/) | Models an expiring seat hold and tests claims from two SQLite connections | Python, SQLite |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Veintiocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Treinta y tres proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -36,5 +36,6 @@ Veintiocho proyectos independientes con guía de ejecución, datos de ejemplo y 
 | [ETag Replay](etag-replay/) | Mide respuestas HTTP condicionales antes y después de cambiar un catálogo | Node.js, HTTP |
 | [Cita con margen](cita-con-margen/) | Busca la primera cita que encaja con el técnico y los márgenes de preparación y limpieza de la cabina | Python, JSON |
 | [Lotes por caducidad](lotes-por-caducidad/) | Compara órdenes de preparación por entrada y caducidad excluyendo lotes no aptos | Python, JSON |
+| [The Last Seat](the-last-seat/) | Modela una reserva temporal de plaza y prueba dos conexiones a SQLite | Python, SQLite |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
