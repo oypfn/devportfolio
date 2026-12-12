@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Butacas sin huecos</title><link rel="stylesheet" href="./estilo.css"><script type="module" src="./app.mjs"></script></head>
+<body>
+<main>
+<header><p class="etiqueta">SALAS · DEMO INTERACTIVA</p><h1>Butacas sin huecos</h1>
+<p>Compara la primera combinación disponible con una que deje menos butacas sueltas.</p></header>
+<section class="panel" aria-labelledby="plano">
+<div class="controles"><h2 id="plano">Plano de la sala</h2><label>Personas <select id="cantidad"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label><button id="restaurar" type="button">Restaurar ejemplo</button></div>
+<p class="instrucciones">Pulsa una butaca para alternar entre libre y ocupada.</p>
+<p class="pantalla">PANTALLA</p>
+<div id="filas"></div>
+<p class="leyenda"><span><i class="libre"></i>Libre</span><span><i class="ocupada"></i>Ocupada</span><span><i class="sugerida"></i>Recomendada</span></p>
+</section>
+<section class="comparativa" aria-label="Comparación" aria-live="polite">
+<article><p class="etiqueta">01 · POR ORDEN</p><h2>Primer bloque libre</h2><p class="bloque" id="primero"></p><p id="huecos-primero"></p></article>
+<article class="mejor"><p class="etiqueta">02 · MENOS HUECOS</p><h2>Bloque recomendado</h2><p class="bloque" id="recomendado"></p><p id="huecos-recomendado"></p></article>
+</section>
+<p class="pie" id="estado" role="status"></p>
+</main>
+</body></html>
