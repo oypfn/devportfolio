@@ -49,6 +49,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Lotes por caducidad](projects/lotes-por-caducidad/) | Compares receipt-order and expiry-order picking plans while excluding ineligible lots | Python, JSON |
 | [The Last Seat](projects/the-last-seat/) | Models an expiring seat hold and tests claims from two SQLite connections | Python, SQLite |
 | [Butacas sin huecos](projects/butacas-sin-huecos/) | Compares contiguous seat blocks and minimizes newly isolated empty seats | JavaScript, HTML, CSS |
+| [Form Repair Route](projects/form-repair-route/) | Compares generic form errors with a linked summary and real keyboard focus | JavaScript, HTML, CSS |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form Repair Route</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div class="eyebrow"><span aria-hidden="true">▰</span> FRONTEND QA LAB</div>
+      <h1>Form Repair Route</h1>
+      <p>Same invalid form. Two ways to show people where to fix it.</p>
+    </header>
+    <div class="layout">
+      <section class="panel form-panel" aria-labelledby="form-title">
+        <div class="kicker">01 / DEMO</div>
+        <h2 id="form-title">Request a return</h2>
+        <div class="mode">
+          <label for="mode">Error pattern</label>
+          <select id="mode">
+            <option value="summary">Linked error summary</option>
+            <option value="banner">Generic banner</option>
+          </select>
+        </div>
+        <p id="demo-info" class="muted">Synthetic values are prefilled. Submit to see the selected pattern. Nothing is sent.</p>
+        <form id="return-form" novalidate>
+          <div id="banner" class="feedback" role="alert" hidden>Something went wrong. Check the form and try again.</div>
+          <div id="summary" class="feedback" hidden>
+            <h3 id="summary-title" tabindex="-1"></h3>
+            <ul id="summary-links"></ul>
+          </div>
+          <p id="result" class="success" role="status" hidden></p>
+          <div class="field">
+            <label for="email">Contact email</label>
+            <input id="email" name="email" type="email" required value="orders.example.com">
+            <p class="error" id="email-error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="reference">Order reference</label>
+            <input id="reference" name="reference" type="text" required value="43" aria-describedby="ref-hint">
+            <p class="hint" id="ref-hint">Format: ORD-1234.</p>
+            <p class="error" id="reference-error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="reason">Reason</label>
+            <select id="reason" name="reason" required>
+              <option value="">Choose one</option>
+              <option value="size">Size or fit</option>
+              <option value="condition">Item condition</option>
+              <option value="other">Other</option>
+            </select>
+            <p class="error" id="reason-error" hidden></p>
+          </div>
+          <div class="buttons">
+            <button type="submit" id="submit">Submit demo</button>
+            <button type="reset" id="reset">Reset example</button>
+          </div>
+        </form>
+      </section>
+      <aside class="panel trace" aria-labelledby="trace-title">
+        <div class="kicker">02 / OBSERVE</div>
+        <h2 id="trace-title">What the page exposes</h2>
+        <p class="muted">These readings come from the rendered form, not a simulator or a screen reader.</p>
+        <dl>
+          <div><dt>Invalid fields on last submit</dt><dd id="trace-errors">Not submitted</dd></div>
+          <div><dt>Visible links to fields</dt><dd id="trace-links">0</dd></div>
+          <div><dt>Fields marked aria-invalid</dt><dd id="trace-marked">0</dd></div>
+          <div><dt>Focus after last submit</dt><dd id="trace-submit-focus">Not submitted</dd></div>
+          <div><dt>Last error link destination</dt><dd id="trace-dest">No link used</dd></div>
+        </dl>
+        <div class="tip">
+          <strong>Try it with the keyboard</strong>
+          <p>After a submit in linked mode, press Tab then Enter. Focus should land on Contact email.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
