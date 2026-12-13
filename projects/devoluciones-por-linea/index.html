@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devoluciones por línea</title>
+<link rel="stylesheet" href="estilo.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<main>
+<header>
+<p class="marca"><span></span> MESA DE OPERACIONES</p>
+<h1>Devoluciones por línea</h1>
+<p class="intro">Comprueba qué unidades se pueden devolver sin mezclar líneas con el mismo SKU.</p>
+</header>
+<section class="panel" aria-labelledby="pedido">
+<h2 id="pedido">Pedido DEMO-107</h2>
+<p class="nota">Compradas − ya devueltas = saldo por línea</p>
+<div id="lineas"></div>
+</section>
+<section class="panel" aria-labelledby="solicitud">
+<h2 id="solicitud">Solicitud de devolución</h2>
+<p class="nota" id="ayuda">Introduce unidades enteras. Deja en 0 las líneas que no uses.</p>
+<form id="formulario">
+<div id="entradas"></div>
+<div class="acciones">
+<button type="submit">Simular lote</button>
+<button type="button" class="secundario" id="alternar">Cargar ejemplo válido</button>
+</div>
+</form>
+</section>
+<section id="resultado" class="resultado" aria-live="polite" aria-atomic="true"></section>
+<footer>Datos ficticios · La simulación no guarda cambios ni emite reembolsos.</footer>
+</main>
+</body>
+</html>

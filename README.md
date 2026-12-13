@@ -51,6 +51,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Butacas sin huecos](projects/butacas-sin-huecos/) | Compares contiguous seat blocks and minimizes newly isolated empty seats | JavaScript, HTML, CSS |
 | [Form Repair Route](projects/form-repair-route/) | Compares generic form errors with a linked summary and real keyboard focus | JavaScript, HTML, CSS |
 | [Dependency Waves](projects/dependency-waves/) | Plans dependency-safe task waves and reports an exact cycle | Python, JSON |
+| [Devoluciones por línea](projects/devoluciones-por-linea/) | Validates partial returns by order line without borrowing units from a matching SKU | JavaScript, HTML, CSS |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
