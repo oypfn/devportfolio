@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Treinta y cinco proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Treinta y seis proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -39,5 +39,6 @@ Treinta y cinco proyectos independientes con guía de ejecución, datos de ejemp
 | [The Last Seat](the-last-seat/) | Modela una reserva temporal de plaza y prueba dos conexiones a SQLite | Python, SQLite |
 | [Butacas sin huecos](butacas-sin-huecos/) | Compara bloques de butacas contiguas y minimiza las nuevas plazas aisladas | JavaScript, HTML, CSS |
 | [Form Repair Route](form-repair-route/) | Compara errores genéricos con un resumen enlazado y comprueba el foco del teclado | JavaScript, HTML, CSS |
+| [Dependency Waves](dependency-waves/) | Agrupa tareas por dependencias y localiza un ciclo exacto | Python, JSON |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {"id": "pack-boxes", "after": ["assemble-kits", "print-labels"]},
+    {"id": "count-parts", "after": []},
+    {"id": "print-labels", "after": ["design-labels"]},
+    {"id": "dispatch", "after": ["pack-boxes"]},
+    {"id": "assemble-kits", "after": ["count-parts"]},
+    {"id": "design-labels", "after": []}
+  ]
+}

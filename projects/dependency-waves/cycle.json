@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    {"id": "dispatch", "after": ["pack-boxes"]},
+    {"id": "pack-boxes", "after": ["dispatch"]},
+    {"id": "count-parts", "after": []},
+    {"id": "archive", "after": ["pack-boxes"]}
+  ]
+}
