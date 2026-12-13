@@ -52,6 +52,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Form Repair Route](projects/form-repair-route/) | Compares generic form errors with a linked summary and real keyboard focus | JavaScript, HTML, CSS |
 | [Dependency Waves](projects/dependency-waves/) | Plans dependency-safe task waves and reports an exact cycle | Python, JSON |
 | [Devoluciones por línea](projects/devoluciones-por-linea/) | Validates partial returns by order line without borrowing units from a matching SKU | JavaScript, HTML, CSS |
+| [Semana ISO sin saltos](projects/semana-iso-sin-saltos/) | Audits missing and duplicate weekly deliveries across ISO week-year boundaries | Python, CSV |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

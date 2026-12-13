@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Treinta y siete proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Treinta y ocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -41,5 +41,6 @@ Treinta y siete proyectos independientes con guía de ejecución, datos de ejemp
 | [Form Repair Route](form-repair-route/) | Compara errores genéricos con un resumen enlazado y comprueba el foco del teclado | JavaScript, HTML, CSS |
 | [Dependency Waves](dependency-waves/) | Agrupa tareas por dependencias y localiza un ciclo exacto | Python, JSON |
 | [Devoluciones por línea](devoluciones-por-linea/) | Valida devoluciones parciales por línea sin tomar unidades de otra línea con el mismo SKU | JavaScript, HTML, CSS |
+| [Semana ISO sin saltos](semana-iso-sin-saltos/) | Audita entregas semanales faltantes o duplicadas al cambiar de año ISO | Python, CSV |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
