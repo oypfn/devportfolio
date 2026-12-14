@@ -54,6 +54,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Devoluciones por línea](projects/devoluciones-por-linea/) | Validates partial returns by order line without borrowing units from a matching SKU | JavaScript, HTML, CSS |
 | [Semana ISO sin saltos](projects/semana-iso-sin-saltos/) | Audits missing and duplicate weekly deliveries across ISO week-year boundaries | Python, CSV |
 | [Config Provenance](projects/config-provenance/) | Traces which settings layer sets or resets each value | Python, JSON |
+| [Traslados en tránsito](projects/traslados-en-transito/) | Separates stock in transit from partial receipts and blocks over-receipt | JavaScript, HTML, CSS |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

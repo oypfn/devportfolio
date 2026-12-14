@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traslados en tránsito</title><link rel="stylesheet" href="estilo.css">
+<main>
+<header><div class="eyebrow">01 / CONTROL DE ALMACÉN</div><h1>Traslados en tránsito</h1><p>Unidades en camino no son unidades disponibles.</p></header>
+<section aria-label="Saldo de unidades" class="saldos">
+<div>Origen <strong id="origen"></strong></div><div>En tránsito <strong id="transito"></strong></div><div>Destino <strong id="destino"></strong></div>
+</section>
+<p class="estado" id="estado"></p>
+<form><label for="cantidad">Unidades</label><input id="cantidad" type="number" min="1" step="1" value="8" required>
+<div class="acciones"><button name="salida">Registrar salida</button><button name="recepcion">Registrar recepción</button></div></form>
+<p id="resultado" role="status" aria-live="polite"></p><button id="reiniciar" type="button">Reiniciar ejemplo</button>
+<footer>Demostración local · No modifica inventario real</footer>
+</main><script type="module" src="app.mjs"></script>
+</html>

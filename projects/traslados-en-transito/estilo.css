@@ -1,0 +1,8 @@
+*{box-sizing:border-box}body{margin:0;background:#e8f1ee;color:#192f2d;font:17px/1.45 system-ui,sans-serif}
+main{width:min(96%,720px);margin:clamp(8px,2.5vw,36px) auto;background:#fff;border-radius:22px;overflow:hidden;padding:clamp(14px,4vw,36px);box-shadow:0 12px 48px #132f2b20}
+header{background:#123d39;color:white;padding:clamp(16px,4vw,32px);border-radius:14px}.eyebrow{color:#afe8ce;font-weight:700;font-size:.78rem;letter-spacing:.13em}h1{font-size:clamp(1.7rem,5vw,3rem);margin:.35em 0;line-height:1.04}header p{margin:0}
+.saldos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:16px}.saldos div{background:#edf4f2;border-radius:8px;padding:8px 6px;text-align:center;font-size:clamp(.83rem,3vw,1.08rem)}.saldos strong{display:block;font-size:2rem;color:#09564d}
+.estado{font-weight:700;color:#116050;margin:10px 0}label{display:block;font-weight:600}input{font:inherit;width:100%;margin:.3rem 0 .55rem;padding:.4rem;border:1px solid #63948a;border-radius:7px}
+.acciones{display:flex;flex-wrap:wrap;gap:7px}.acciones button{flex:1 0 170px}button{font:inherit;font-weight:650;border:1px solid #176a59;border-radius:8px;background:#176a59;color:white;padding:.35rem .65rem;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #1a53ac;outline-offset:2px}
+#resultado{background:#eef6f4;border-left:4px solid #176a59;padding:.55rem .65rem;margin:.75rem 0;min-height:2.6rem}#resultado.error{background:#fff0eb;color:#80231a;border-color:#a63326}
+#reiniciar{background:white;color:#145045;font-size:.85rem}footer{margin-top:.65rem;font-size:.83rem;color:#415853}

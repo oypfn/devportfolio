@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Treinta y nueve proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cuarenta proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -43,5 +43,6 @@ Treinta y nueve proyectos independientes con guía de ejecución, datos de ejemp
 | [Devoluciones por línea](devoluciones-por-linea/) | Valida devoluciones parciales por línea sin tomar unidades de otra línea con el mismo SKU | JavaScript, HTML, CSS |
 | [Semana ISO sin saltos](semana-iso-sin-saltos/) | Audita entregas semanales faltantes o duplicadas al cambiar de año ISO | Python, CSV |
 | [Config Provenance](config-provenance/) | Rastrea qué capa de configuración fija o restablece cada valor | Python, JSON |
+| [Traslados en tránsito](traslados-en-transito/) | Separa existencias en tránsito de recepciones parciales y bloquea excesos | JavaScript, HTML, CSS |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
