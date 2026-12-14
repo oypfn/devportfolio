@@ -53,6 +53,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Dependency Waves](projects/dependency-waves/) | Plans dependency-safe task waves and reports an exact cycle | Python, JSON |
 | [Devoluciones por línea](projects/devoluciones-por-linea/) | Validates partial returns by order line without borrowing units from a matching SKU | JavaScript, HTML, CSS |
 | [Semana ISO sin saltos](projects/semana-iso-sin-saltos/) | Audits missing and duplicate weekly deliveries across ISO week-year boundaries | Python, CSV |
+| [Config Provenance](projects/config-provenance/) | Traces which settings layer sets or resets each value | Python, JSON |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

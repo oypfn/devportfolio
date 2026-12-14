@@ -1,0 +1,7 @@
+{
+  "defaults": {"page_size": 24, "show_prices": true, "theme": "light"},
+  "layers": {
+    "Store": {"page_size": 48, "show_prices": false},
+    "Kiosk": {"page_size": null, "theme": "slate"}
+  }
+}
