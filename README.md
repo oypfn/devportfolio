@@ -55,6 +55,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Semana ISO sin saltos](projects/semana-iso-sin-saltos/) | Audits missing and duplicate weekly deliveries across ISO week-year boundaries | Python, CSV |
 | [Config Provenance](projects/config-provenance/) | Traces which settings layer sets or resets each value | Python, JSON |
 | [Traslados en tránsito](projects/traslados-en-transito/) | Separates stock in transit from partial receipts and blocks over-receipt | JavaScript, HTML, CSS |
+| [Rollout Buckets](projects/rollout-buckets/) | Previews which stable feature-flag buckets change when a rollout threshold moves | Python, JSON |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
