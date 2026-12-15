@@ -1,0 +1,3 @@
+trace	request	-	0	500	Checkout
+trace	inventory	request	150	400	Inventory
+trace	db	request	50	350	Database

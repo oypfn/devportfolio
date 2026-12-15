@@ -56,6 +56,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Config Provenance](projects/config-provenance/) | Traces which settings layer sets or resets each value | Python, JSON |
 | [Traslados en tránsito](projects/traslados-en-transito/) | Separates stock in transit from partial receipts and blocks over-receipt | JavaScript, HTML, CSS |
 | [Rollout Buckets](projects/rollout-buckets/) | Previews which stable feature-flag buckets change when a rollout threshold moves | Python, JSON |
+| [Trace Window](projects/trace-window/) | Explains overlapping child spans in one request without double-counting wall time | Rust |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

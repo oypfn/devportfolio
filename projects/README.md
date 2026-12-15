@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cuarenta y un proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cuarenta y dos proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -45,5 +45,6 @@ Cuarenta y un proyectos independientes con guía de ejecución, datos de ejemplo
 | [Config Provenance](config-provenance/) | Rastrea qué capa de configuración fija o restablece cada valor | Python, JSON |
 | [Traslados en tránsito](traslados-en-transito/) | Separa existencias en tránsito de recepciones parciales y bloquea excesos | JavaScript, HTML, CSS |
 | [Rollout Buckets](rollout-buckets/) | Simula qué grupos estables cambian al mover el umbral de un despliegue | Python, JSON |
+| [Trace Window](trace-window/) | Mide tramos solapados de una petición sin contar dos veces el tiempo transcurrido | Rust |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
