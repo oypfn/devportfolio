@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cuarenta y tres proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cuarenta y cuatro proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -47,5 +47,6 @@ Cuarenta y tres proyectos independientes con guía de ejecución, datos de ejemp
 | [Rollout Buckets](rollout-buckets/) | Simula qué grupos estables cambian al mover el umbral de un despliegue | Python, JSON |
 | [Trace Window](trace-window/) | Mide tramos solapados de una petición sin contar dos veces el tiempo transcurrido | Rust |
 | [Pausa antes de reintentar](pausa-antes-de-reintentar/) | Comprueba si Retry-After cabe en el plazo del cliente | Java |
+| [Cambios sin pisarse](cambios-sin-pisarse/) | Combina ediciones independientes sin ocultar conflictos por campo | JavaScript |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

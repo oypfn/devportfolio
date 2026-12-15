@@ -1,0 +1,5 @@
+{
+  "base": {"título":"Taller de jueves","sala":"Sala 1","hora":"16:00"},
+  "local": {"título":"Taller de React","sala":"Sala 1","hora":"17:00"},
+  "remoto": {"título":"Taller de jueves","sala":"Sala 2","hora":"18:00"}
+}

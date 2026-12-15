@@ -58,6 +58,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Rollout Buckets](projects/rollout-buckets/) | Previews which stable feature-flag buckets change when a rollout threshold moves | Python, JSON |
 | [Trace Window](projects/trace-window/) | Explains overlapping child spans in one request without double-counting wall time | Rust |
 | [Pausa antes de reintentar](projects/pausa-antes-de-reintentar/) | Checks whether a server’s Retry-After fits a client deadline | Java |
+| [Cambios sin pisarse](projects/cambios-sin-pisarse/) | Combines independent offline edits while exposing conflicting field changes | JavaScript |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
