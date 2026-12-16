@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cuarenta y cinco proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cuarenta y seis proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -49,5 +49,6 @@ Cuarenta y cinco proyectos independientes con guía de ejecución, datos de ejem
 | [Pausa antes de reintentar](pausa-antes-de-reintentar/) | Comprueba si Retry-After cabe en el plazo del cliente | Java |
 | [Cambios sin pisarse](cambios-sin-pisarse/) | Combina ediciones independientes sin ocultar conflictos por campo | JavaScript |
 | [Bounded Inbox](bounded-inbox/) | Demuestra el comportamiento de un buzón acotado al llenarse o cerrarse | Rust |
+| [Tarifa de aquel día](tarifa-de-aquel-dia/) | Audita tarifas por vigencia y señala huecos o solapes | Python, SQLite |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
