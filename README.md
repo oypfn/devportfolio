@@ -61,6 +61,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Cambios sin pisarse](projects/cambios-sin-pisarse/) | Combines independent offline edits while exposing conflicting field changes | JavaScript |
 | [Bounded Inbox](projects/bounded-inbox/) | Shows how a bounded inbox responds when full or disconnected | Rust |
 | [Tarifa de aquel día](projects/tarifa-de-aquel-dia/) | Audits historical orders against effective date ranges and flags gaps or overlaps | Python, SQLite |
+| [Asset Echo](projects/asset-echo/) | Groups repeated static assets by content and counts repeated logical bytes | Node.js, JavaScript |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
