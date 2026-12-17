@@ -1,0 +1,5 @@
+job	key	target	toolchain	profile	lock_id
+linux-rebuild	linux-release	linux-x64	1.92	release	lock-v2
+linux-baseline	linux-release	linux-x64	1.92	release	lock-v1
+linux-rerun	linux-release	linux-x64	1.92	release	lock-v1
+win-baseline	windows-release	windows-x64	1.92	release	lock-v1

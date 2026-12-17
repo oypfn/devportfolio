@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cuarenta y siete proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cuarenta y ocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -51,5 +51,6 @@ Cuarenta y siete proyectos independientes con guía de ejecución, datos de ejem
 | [Bounded Inbox](bounded-inbox/) | Demuestra el comportamiento de un buzón acotado al llenarse o cerrarse | Rust |
 | [Tarifa de aquel día](tarifa-de-aquel-dia/) | Audita tarifas por vigencia y señala huecos o solapes | Python, SQLite |
 | [Asset Echo](asset-echo/) | Agrupa copias de recursos estáticos por contenido y cuenta bytes repetidos | Node.js, JavaScript |
+| [Cache Key Review](cache-key-review/) | Audita claves de caché de CI que comparten entradas de compilación distintas | Rust, TSV |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
