@@ -64,6 +64,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Asset Echo](projects/asset-echo/) | Groups repeated static assets by content and counts repeated logical bytes | Node.js, JavaScript |
 | [Cache Key Review](projects/cache-key-review/) | Audits proposed CI cache keys for differing build inputs | Rust, TSV |
 | [Texto bajo la página](projects/texto-bajo-la-pagina/) | Reports which PDF pages yield usable text without running OCR | Python, pypdf |
+| [Dimensiones a la vista](projects/dimensiones-a-la-vista/) | Flags missing or invalid HTML image dimensions by source line | Python, HTML |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
