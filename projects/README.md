@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cuarenta y ocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cuarenta y nueve proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -52,5 +52,6 @@ Cuarenta y ocho proyectos independientes con guía de ejecución, datos de ejemp
 | [Tarifa de aquel día](tarifa-de-aquel-dia/) | Audita tarifas por vigencia y señala huecos o solapes | Python, SQLite |
 | [Asset Echo](asset-echo/) | Agrupa copias de recursos estáticos por contenido y cuenta bytes repetidos | Node.js, JavaScript |
 | [Cache Key Review](cache-key-review/) | Audita claves de caché de CI que comparten entradas de compilación distintas | Rust, TSV |
+| [Texto bajo la página](texto-bajo-la-pagina/) | Indica qué páginas de un PDF devuelven texto extraíble, sin OCR | Python, pypdf |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
