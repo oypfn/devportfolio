@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cincuenta proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cincuenta y un proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -54,5 +54,6 @@ Cincuenta proyectos independientes con guía de ejecución, datos de ejemplo y p
 | [Cache Key Review](cache-key-review/) | Audita claves de caché de CI que comparten entradas de compilación distintas | Rust, TSV |
 | [Texto bajo la página](texto-bajo-la-pagina/) | Indica qué páginas de un PDF devuelven texto extraíble, sin OCR | Python, pypdf |
 | [Dimensiones a la vista](dimensiones-a-la-vista/) | Localiza atributos de tamaño ausentes o inválidos en imágenes HTML | Python, HTML |
+| [Manifest Drift](manifest-drift/) | Compara manifiestos por ruta y señala artefactos añadidos, eliminados o modificados | TypeScript, Node.js |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
