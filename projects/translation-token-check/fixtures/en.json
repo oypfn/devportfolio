@@ -1,0 +1,7 @@
+{
+  "inbox.summary": "{{count}} messages for {{name}}",
+  "files.selected": "{{count}} selected; press Enter to open {{count}} files",
+  "receipt.total": "Total: {{amount}} {{currency}}",
+  "export.ready": "Export ready",
+  "account.greeting": "Hello, {{name}}"
+}

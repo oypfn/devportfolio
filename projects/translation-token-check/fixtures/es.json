@@ -1,0 +1,7 @@
+{
+  "inbox.summary": "Para {{name}}: {{count}} mensajes",
+  "files.selected": "{{count}} seleccionados; pulsa Intro para abrirlos",
+  "receipt.total": "Total: {{amount}} {{moneda}}",
+  "export.ready": "Exportación lista",
+  "settings.legacy": "Ajuste antiguo"
+}
