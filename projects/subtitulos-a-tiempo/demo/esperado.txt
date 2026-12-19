@@ -1,0 +1,5 @@
+3 bloques · 2 incidencias
+Cobertura: 4700 / 7000 ms
+Sin subtítulos: 2300 ms
+Línea 9 [solapamiento]: 400 ms compartidos con el bloque de la línea 6
+Línea 12 [fuera_de_video]: 600 ms del bloque fuera del vídeo
