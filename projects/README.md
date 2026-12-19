@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cincuenta y tres proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cincuenta y cuatro proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -57,5 +57,6 @@ Cincuenta y tres proyectos independientes con guía de ejecución, datos de ejem
 | [Manifest Drift](manifest-drift/) | Compara manifiestos por ruta y señala artefactos añadidos, eliminados o modificados | TypeScript, Node.js |
 | [Secuencia a la vista](secuencia-a-la-vista/) | Detecta rangos ausentes y posiciones repetidas por partición en una exportación consecutiva | Python, TSV |
 | [Translation Token Check](translation-token-check/) | Comprueba claves y recuentos de variables de interpolación en JSON de idiomas | Node.js, JSON |
+| [Threshold Coverage](threshold-coverage/) | Combina recuentos por umbral de latencia entre réplicas sin promediar porcentajes | Rust, TSV |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

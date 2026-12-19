@@ -68,6 +68,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Manifest Drift](projects/manifest-drift/) | Compares build manifests by path and reports added, removed or changed artifacts | TypeScript, Node.js |
 | [Secuencia a la vista](projects/secuencia-a-la-vista/) | Reports missing ranges and repeated positions by partition in a dense export | Python, TSV |
 | [Translation Token Check](projects/translation-token-check/) | Checks locale JSON keys and counts of interpolation placeholders | Node.js, JSON |
+| [Threshold Coverage](projects/threshold-coverage/) | Combines exact latency-threshold counts across replicas without averaging percentages | Rust, TSV |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

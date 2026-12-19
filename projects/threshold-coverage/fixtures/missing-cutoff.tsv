@@ -1,0 +1,6 @@
+replica	le_ms	count
+a	250	45
+a	+Inf	50
+b	200	9
+b	300	15
+b	+Inf	20
