@@ -1,0 +1,16 @@
+SQLite 3.55.0 · 240 registros sintéticos
+Área: inventario · desde 2026-12-18 · máximo 5
+
+SIN ÍNDICE
+  SCAN incidencias
+  USE TEMP B-TREE FOR ORDER BY
+
+CON ÍNDICE
+  SEARCH incidencias USING INDEX idx_incidencias_area_fecha_id (area=? AND fecha>?)
+
+Salida idéntica (filas y orden): sí
+  2026-12-20 · L-0239 · id 239
+  2026-12-20 · L-0236 · id 236
+  2026-12-20 · L-0233 · id 233
+  2026-12-20 · L-0230 · id 230
+  2026-12-19 · L-0227 · id 227
