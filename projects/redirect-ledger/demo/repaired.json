@@ -1,0 +1,11 @@
+{
+  "finalRoutes": ["/guides", "/accessibility", "/archive-2026", "/shop-new"],
+  "redirects": [
+    {"from": "/archive", "to": "/archive-2026"},
+    {"from": "/start", "to": "/guides"},
+    {"from": "/help", "to": "/guides"},
+    {"from": "/a11y", "to": "/accessibility"},
+    {"from": "/catalog", "to": "/shop-new"},
+    {"from": "/shop", "to": "/shop-new"}
+  ]
+}
