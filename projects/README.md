@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cincuenta y seis proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cincuenta y siete proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -60,5 +60,6 @@ Cincuenta y seis proyectos independientes con guía de ejecución, datos de ejem
 | [Threshold Coverage](threshold-coverage/) | Combina recuentos por umbral de latencia entre réplicas sin promediar porcentajes | Rust, TSV |
 | [Subtítulos a tiempo](subtitulos-a-tiempo/) | Revisa tiempos y cobertura de subtítulos WebVTT en una pista editorial | Python, WebVTT |
 | [Índice a la vista](indice-a-la-vista/) | Compara planes de SQLite y verifica que el orden y las filas no cambian al añadir un índice compuesto | Python, SQLite |
+| [Import Replay Ledger](import-replay-ledger/) | Prueba reintentos de recepción en CSV y rechaza lotes en conflicto sin cambiar el total | Python, CSV |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
