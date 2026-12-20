@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cincuenta y siete proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Cincuenta y ocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -61,5 +61,6 @@ Cincuenta y siete proyectos independientes con guía de ejecución, datos de eje
 | [Subtítulos a tiempo](subtitulos-a-tiempo/) | Revisa tiempos y cobertura de subtítulos WebVTT en una pista editorial | Python, WebVTT |
 | [Índice a la vista](indice-a-la-vista/) | Compara planes de SQLite y verifica que el orden y las filas no cambian al añadir un índice compuesto | Python, SQLite |
 | [Import Replay Ledger](import-replay-ledger/) | Prueba reintentos de recepción en CSV y rechaza lotes en conflicto sin cambiar el total | Python, CSV |
+| [Archivo por lotes](archivo-por-lotes/) | Conserva la selección entre filtros y rechaza confirmaciones de archivo desactualizadas | Node.js, HTML, CSS |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

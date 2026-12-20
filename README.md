@@ -72,6 +72,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Subtítulos a tiempo](projects/subtitulos-a-tiempo/) | Checks WebVTT cue timing and coverage for a single editorial track | Python, WebVTT |
 | [Índice a la vista](projects/indice-a-la-vista/) | Compares SQLite query plans and verifies identical ordered results after adding a composite index | Python, SQLite |
 | [Import Replay Ledger](projects/import-replay-ledger/) | Tests CSV receipt retries and rejects conflicting batches without changing the total | Python, CSV |
+| [Archivo por lotes](projects/archivo-por-lotes/) | Preserves bulk selection across filters and rejects stale archive previews | Node.js, HTML, CSS |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

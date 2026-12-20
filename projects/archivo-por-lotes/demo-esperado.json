@@ -1,0 +1,26 @@
+{
+  "total": 3,
+  "enPagina": 1,
+  "fuera": 2,
+  "filas": [
+    {
+      "id": "L-101",
+      "nombre": "Etiquetas térmicas",
+      "visible": true
+    },
+    {
+      "id": "L-102",
+      "nombre": "Cajas pequeñas",
+      "visible": false
+    },
+    {
+      "id": "L-103",
+      "nombre": "Precintos azules",
+      "visible": false
+    }
+  ],
+  "revisionAnterior": {
+    "estado": 409,
+    "archivados": 0
+  }
+}
