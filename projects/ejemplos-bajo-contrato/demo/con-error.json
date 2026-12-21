@@ -1,0 +1,80 @@
+{
+  "openapi": "3.1.1",
+  "info": {
+    "title": "Inventario sintético",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/lotes": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Lotes encontrados",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "lineas": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "sku": {
+                            "type": "string"
+                          },
+                          "cantidad": {
+                            "type": "integer"
+                          }
+                        },
+                        "required": [
+                          "sku",
+                          "cantidad"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "lineas"
+                  ]
+                },
+                "examples": {
+                  "un-articulo": {
+                    "value": {
+                      "lineas": [
+                        {
+                          "sku": "A1",
+                          "cantidad": 1
+                        }
+                      ]
+                    }
+                  },
+                  "sin-articulos": {
+                    "value": {
+                      "lineas": []
+                    }
+                  },
+                  "dos-articulos": {
+                    "value": {
+                      "lineas": [
+                        {
+                          "sku": "A1",
+                          "cantidad": 2
+                        },
+                        {
+                          "sku": "B2",
+                          "cantidad": "2"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Sesenta y un proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Sesenta y dos proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -65,5 +65,6 @@ Sesenta y un proyectos independientes con guía de ejecución, datos de ejemplo 
 | [Redirect Ledger](redirect-ledger/) | Revisa planes de redirección web y detecta cadenas, bucles y destinos finales ausentes | TypeScript, Node.js |
 | [Shard Before You Run](shard-before-you-run/) | Compara la carga estimada de los lotes de pruebas antes de ejecutarlos | Python, CSV |
 | [Cita a dos horas](cita-a-dos-horas/) | Compara citas entre zonas y señala horas repetidas, inexistentes o con cambio de fecha | Node.js, Intl, HTML, CSS |
+| [Ejemplos bajo contrato](ejemplos-bajo-contrato/) | Contrasta ejemplos de una respuesta OpenAPI con un subconjunto del esquema declarado | Node.js, OpenAPI |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
