@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Cincuenta y nueve proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Sesenta proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -63,5 +63,6 @@ Cincuenta y nueve proyectos independientes con guía de ejecución, datos de eje
 | [Import Replay Ledger](import-replay-ledger/) | Prueba reintentos de recepción en CSV y rechaza lotes en conflicto sin cambiar el total | Python, CSV |
 | [Archivo por lotes](archivo-por-lotes/) | Conserva la selección entre filtros y rechaza confirmaciones de archivo desactualizadas | Node.js, HTML, CSS |
 | [Redirect Ledger](redirect-ledger/) | Revisa planes de redirección web y detecta cadenas, bucles y destinos finales ausentes | TypeScript, Node.js |
+| [Shard Before You Run](shard-before-you-run/) | Compara la carga estimada de los lotes de pruebas antes de ejecutarlos | Python, CSV |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

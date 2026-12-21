@@ -1,0 +1,11 @@
+suite,seconds
+api-read,85
+api-write,40
+browser-account,90
+browser-checkout,100
+cache,20
+catalog,45
+exports,80
+mail,30
+search,50
+smoke,15

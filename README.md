@@ -74,6 +74,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Import Replay Ledger](projects/import-replay-ledger/) | Tests CSV receipt retries and rejects conflicting batches without changing the total | Python, CSV |
 | [Archivo por lotes](projects/archivo-por-lotes/) | Preserves bulk selection across filters and rejects stale archive previews | Node.js, HTML, CSS |
 | [Redirect Ledger](projects/redirect-ledger/) | Audits website redirect plans for chains, loops and missing final routes | TypeScript, Node.js |
+| [Shard Before You Run](projects/shard-before-you-run/) | Compares estimated CI test-shard loads before running suites | Python, CSV |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
