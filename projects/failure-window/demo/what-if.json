@@ -1,0 +1,58 @@
+{
+  "minutes": 6,
+  "threshold": 3,
+  "streams": {
+    "billing": [
+      {
+        "minute": 0,
+        "result": "fail"
+      },
+      {
+        "minute": 1,
+        "result": "fail"
+      },
+      {
+        "minute": 3,
+        "result": "fail"
+      },
+      {
+        "minute": 4,
+        "result": "fail"
+      },
+      {
+        "minute": 5,
+        "result": "pass"
+      },
+      {
+        "minute": 2,
+        "result": "fail"
+      }
+    ],
+    "sync": [
+      {
+        "minute": 0,
+        "result": "pass"
+      },
+      {
+        "minute": 1,
+        "result": "fail"
+      },
+      {
+        "minute": 2,
+        "result": "fail"
+      },
+      {
+        "minute": 3,
+        "result": "fail"
+      },
+      {
+        "minute": 4,
+        "result": "pass"
+      },
+      {
+        "minute": 5,
+        "result": "pass"
+      }
+    ]
+  }
+}
