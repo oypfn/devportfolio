@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cupos sin pasarse</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="reparto.js" defer></script>
+  <script src="interfaz.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="etiqueta">INVENTARIO SIMULADO / SKU LM-24</p>
+      <h1>Cupos sin pasarse</h1>
+      <p>Reparte unidades entre web y tienda sin tocar la reserva.</p>
+    </header>
+    <section class="panel" aria-labelledby="confirmado">
+      <h2 id="confirmado">Reparto confirmado</h2>
+      <dl class="metricas">
+        <div><dt>Stock físico</dt><dd id="fisico"></dd></div>
+        <div><dt>Reserva</dt><dd id="reserva"></dd></div>
+        <div><dt>Web</dt><dd id="webConfirmado"></dd></div>
+        <div><dt>Tienda</dt><dd id="tiendaConfirmada"></dd></div>
+        <div class="libre"><dt>Sin asignar</dt><dd id="libre"></dd></div>
+      </dl>
+      <div class="barra" aria-hidden="true">
+        <span id="bReserva"></span><span id="bWeb"></span><span id="bTienda"></span><span id="bLibre"></span>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="propuesta">
+      <h2 id="propuesta">Proponer un reparto</h2>
+      <p id="ayuda">Introduce el total para cada canal, no el incremento. Se aplican ambos cupos o ninguno.</p>
+      <form id="formulario" novalidate>
+        <div class="campos">
+          <div><label for="web">Cupo web</label><input id="web" name="web" type="text" inputmode="numeric" aria-describedby="ayuda"></div>
+          <div><label for="tienda">Cupo tienda</label><input id="tienda" name="tienda" type="text" inputmode="numeric" aria-describedby="ayuda"></div>
+        </div>
+        <div class="acciones"><button type="submit">Aplicar reparto</button><button type="button" class="secundario" id="ejemplo">Cargar propuesta 14 + 8</button></div>
+      </form>
+      <p id="aviso" role="status" aria-atomic="true"></p>
+    </section>
+    <footer>Demostración local · No modifica un inventario real.</footer>
+  </main>
+</body>
+</html>

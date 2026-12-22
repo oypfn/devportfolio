@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Sesenta y tres proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Sesenta y cuatro proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -67,5 +67,6 @@ Sesenta y tres proyectos independientes con guía de ejecución, datos de ejempl
 | [Cita a dos horas](cita-a-dos-horas/) | Compara citas entre zonas y señala horas repetidas, inexistentes o con cambio de fecha | Node.js, Intl, HTML, CSS |
 | [Ejemplos bajo contrato](ejemplos-bajo-contrato/) | Contrasta ejemplos de una respuesta OpenAPI con un subconjunto del esquema declarado | Node.js, OpenAPI |
 | [Outbox Replay Lab](outbox-replay-lab/) | Demuestra escrituras atómicas en la bandeja de salida y un reintento sin duplicar el efecto en SQLite | Python, SQLite |
+| [Cupos sin pasarse](cupos-sin-pasarse/) | Reparte existencias entre canales sin tocar la reserva fija | JavaScript, HTML, CSS |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

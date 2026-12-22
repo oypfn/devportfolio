@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.53 system-ui, sans-serif;
+  color: #172424;
+  background: #eaf3f0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(810px, 100%); margin: auto; padding: 48px 20px 24px; }
+header { margin-bottom: 22px; }
+.etiqueta { font-size: .79rem; letter-spacing: .13em; color: #315d56; font-weight: 750; margin: 0; }
+h1 { margin: .2em 0; font-size: clamp(2.15rem, 7vw, 4rem); line-height: 1.04; letter-spacing: -.045em; }
+h2 { font-size: 1.33rem; margin: 0; }
+p { margin: .45em 0; }
+.panel { background: white; border: 1px solid #c9ddd7; border-radius: 20px; padding: 21px; margin: 12px 0; }
+.metricas { display: grid; grid-template-columns: repeat(auto-fit, minmax(93px, 1fr)); gap: .45rem; margin: 1rem 0; }
+.metricas div { padding: .7rem .45rem; background: #edf5f2; border-radius: .6rem; }
+.metricas .libre { background: #def2bf; }
+.metricas dt { font-size: .84rem; }
+.metricas dd { font-size: 1.9rem; font-weight: 740; margin: 0; line-height: 1.1; }
+.barra { display:flex; background:#e9f2ee; height:.59rem; border-radius:1rem; overflow:hidden; }
+#bReserva { background: #38605b; }
+#bWeb { background: #0e8174; }
+#bTienda { background: #5783a6; }
+#bLibre { background: #a4ca66; }
+.campos, .acciones { display: flex; flex-wrap: wrap; gap: .65rem; margin: .8rem 0 0; }
+.campos > div { flex: 1 1 110px; min-width: 0; }
+label { display: block; font-weight: 650; }
+input, button { font: inherit; border-radius: .5rem; min-height: 44px; }
+input { width: 100%; padding: .45rem .7rem; border: 1px solid #567972; }
+[aria-invalid=true] { border: 2px solid #9a302a; }
+:focus-visible { outline: 3px solid #176a92; outline-offset: 3px; }
+button { padding: .5em .9em; border: 2px solid #14443d; background: #14443d; color:#fff; font-weight:650; cursor:pointer; }
+button.secundario { background: white; color:#14443d; }
+#aviso:not(:empty) { padding: .65em .8em; margin: .9em 0 0; border-radius: .6rem; }
+[data-tipo=error] { color:#7e261d; background:#fff0eb; }
+[data-tipo=bien] { color:#214b31; background:#e6f4df; }
+[data-tipo=info] { color:#264f59; background:#e5f1f3; }
+footer { color:#315d56; font-size:.86rem; }
+@media (max-width: 450px) { main { padding: 24px 12px; } .panel { padding: 14px; } }
