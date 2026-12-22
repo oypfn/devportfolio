@@ -77,6 +77,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Shard Before You Run](projects/shard-before-you-run/) | Compares estimated CI test-shard loads before running suites | Python, CSV |
 | [Cita a dos horas](projects/cita-a-dos-horas/) | Compares appointment times across zones and flags repeated, skipped and cross-date times | Node.js, Intl, HTML, CSS |
 | [Ejemplos bajo contrato](projects/ejemplos-bajo-contrato/) | Checks inline OpenAPI response examples against the declared schema subset | Node.js, OpenAPI |
+| [Outbox Replay Lab](projects/outbox-replay-lab/) | Demonstrates atomic outbox writes and a replay without a duplicate SQLite effect | Python, SQLite |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
