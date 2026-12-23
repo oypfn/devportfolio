@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Sesenta y seis proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Sesenta y siete proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -70,5 +70,6 @@ Sesenta y seis proyectos independientes con guía de ejecución, datos de ejempl
 | [Cupos sin pasarse](cupos-sin-pasarse/) | Reparte existencias entre canales sin tocar la reserva fija | JavaScript, HTML, CSS |
 | [Failure Window](failure-window/) | Distingue las comprobaciones ausentes de los fallos consecutivos registrados en series sintéticas | Node.js, JSON |
 | [Run Budget](run-budget/) | Compara estimaciones de la siguiente fase sin consumir la reserva de limpieza | Python, JSON |
+| [Campos por motivo](campos-por-motivo/) | Conserva los valores comunes del formulario y excluye del JSON los campos del motivo anterior | JavaScript, HTML, CSS |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

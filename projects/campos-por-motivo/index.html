@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Campos por motivo</title><link rel="stylesheet" href="estilo.css"><script defer src="campos.js"></script><script defer src="interfaz.js"></script></head>
+<body><main>
+<header><p>Laboratorio de formularios · 01</p><h1>Campos por motivo</h1><p>Al cambiar de motivo, el número de pedido se queda. Los datos del motivo anterior, no.</p></header>
+<div class="paneles">
+<section aria-labelledby="solicitud"><h2 id="solicitud">Solicitud de ejemplo</h2>
+<form id="solicitud-form" novalidate>
+<label for="pedido">Pedido</label><input id="pedido" name="pedido" value="P-1042" required>
+<label for="motivo">Motivo</label><select id="motivo" name="motivo" required><option value="copia">Pedir una copia</option><option value="corregir">Corregir una referencia</option></select>
+<div id="rama-correo"><label for="correo">Correo de destino</label><input type="email" id="correo" name="correo" value="demo@example.com" required></div>
+<div id="rama-referencia" hidden><label for="referencia">Referencia nueva</label><input id="referencia" name="referencia" placeholder="REF-B17" disabled></div>
+<button>Ver datos de la solicitud</button>
+<p id="estado" role="status" aria-atomic="true"></p>
+</form>
+</section>
+<section aria-labelledby="previa"><h2 id="previa">Vista previa JSON</h2><p>No se envían datos. Aquí puedes revisar exactamente qué campos incluye la solicitud.</p><pre id="payload" aria-label="Datos de la vista previa"></pre></section>
+</div>
+<footer>Datos sintéticos · Ejecución local · Sin conexión al servidor</footer>
+</main></body></html>

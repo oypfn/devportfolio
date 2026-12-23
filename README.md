@@ -81,6 +81,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Cupos sin pasarse](projects/cupos-sin-pasarse/) | Allocates inventory across channels without using the fixed reserve | JavaScript, HTML, CSS |
 | [Failure Window](projects/failure-window/) | Separates missing job checks from consecutive recorded failures in synthetic timelines | Node.js, JSON |
 | [Run Budget](projects/run-budget/) | Compares next-phase estimates while preserving a fixed cleanup reserve | Python, JSON |
+| [Campos por motivo](projects/campos-por-motivo/) | Keeps shared form values while excluding fields from the previous reason in a JSON preview | JavaScript, HTML, CSS |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
