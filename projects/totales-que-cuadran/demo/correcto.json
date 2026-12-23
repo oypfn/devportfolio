@@ -1,0 +1,52 @@
+{
+  "paginasEsperadas": 3,
+  "control": {
+    "total": 100,
+    "grupos": {
+      "norte": 36,
+      "sur": 40,
+      "oeste": 24
+    }
+  },
+  "paginas": [
+    {
+      "numero": 1,
+      "filas": [
+        {
+          "grupo": "norte",
+          "cantidad": 11
+        },
+        {
+          "grupo": "sur",
+          "cantidad": 14
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "filas": [
+        {
+          "grupo": "norte",
+          "cantidad": 25
+        },
+        {
+          "grupo": "oeste",
+          "cantidad": 10
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "filas": [
+        {
+          "grupo": "sur",
+          "cantidad": 26
+        },
+        {
+          "grupo": "oeste",
+          "cantidad": 14
+        }
+      ]
+    }
+  ]
+}
