@@ -1,0 +1,13 @@
+{
+  "deadline_seconds": 30,
+  "cleanup_reserve_seconds": 6,
+  "spent": [
+    {"name":"Read source records", "seconds":9},
+    {"name":"Build report rows", "seconds":8}
+  ],
+  "proposals": [
+    {"name":"Full verification", "seconds":10},
+    {"name":"Focused verification", "seconds":7},
+    {"name":"Rerun all checks", "seconds":14}
+  ]
+}

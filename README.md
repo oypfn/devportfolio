@@ -80,6 +80,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Outbox Replay Lab](projects/outbox-replay-lab/) | Demonstrates atomic outbox writes and a replay without a duplicate SQLite effect | Python, SQLite |
 | [Cupos sin pasarse](projects/cupos-sin-pasarse/) | Allocates inventory across channels without using the fixed reserve | JavaScript, HTML, CSS |
 | [Failure Window](projects/failure-window/) | Separates missing job checks from consecutive recorded failures in synthetic timelines | Node.js, JSON |
+| [Run Budget](projects/run-budget/) | Compares next-phase estimates while preserving a fixed cleanup reserve | Python, JSON |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
