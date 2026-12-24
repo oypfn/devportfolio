@@ -84,6 +84,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Campos por motivo](projects/campos-por-motivo/) | Keeps shared form values while excluding fields from the previous reason in a JSON preview | JavaScript, HTML, CSS |
 | [Totales que cuadran](projects/totales-que-cuadran/) | Audits report coverage and grouped subtotals even when the grand total matches | Node.js, JSON |
 | [Route Match](projects/route-match/) | Previews exact and longest segment-prefix route matches and rejects duplicate normalized rules | Rust, TSV |
+| [Tabla ordenada](projects/tabla-ordenada/) | Compares numeric and lexical sorting, preserves ties and updates active column state | HTML, CSS, JavaScript |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

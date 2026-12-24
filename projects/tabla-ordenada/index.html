@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tabla ordenada · Inventario</title><link rel="stylesheet" href="estilo.css"><script defer src="orden.js"></script><script defer src="interfaz.js"></script></head>
+<body><main>
+<header><p class="eyebrow">LAB DE INTERFACES / 01</p><h1>Tabla ordenada<span>.</span></h1><p class="lead">Una cifra no se ordena como un texto.</p></header>
+<section class="comparacion" aria-label="Comparación de criterios"><div class="tile bad"><p>ORDEN COMO TEXTO</p><strong id="lexico"></strong></div><div class="tile good"><p>ORDEN NUMÉRICO</p><strong id="numerico"></strong></div></section>
+<section class="panel">
+<p class="label">INVENTARIO DE PRUEBA</p>
+<h2>Existencias por producto</h2>
+<p id="estado" role="status">Orden original</p>
+<div class="table-wrap">
+<table><caption class="sr">Existencias sintéticas. Pulsa los botones de los encabezados para ordenar; vuelve a pulsar para invertir el sentido.</caption>
+<thead><tr><th scope="col" data-col="codigo"><button data-sort="codigo">Código <span aria-hidden="true">↕</span></button></th><th scope="col" data-col="producto"><button data-sort="producto">Producto <span aria-hidden="true">↕</span></button></th><th scope="col" data-col="unidades"><button data-sort="unidades">Unidades <span aria-hidden="true">↕</span></button></th></tr></thead>
+<tbody id="filas"></tbody></table>
+</div>
+<p class="note">Los empates conservan su orden original. Cada encabezado indica el sentido de ordenación activo.</p>
+</section>
+<footer>HTML semántico · CSS · JavaScript · Datos ficticios</footer>
+</main></body></html>

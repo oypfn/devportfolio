@@ -1,0 +1,14 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const {ordenar}=require('./orden.js');
+const r=[{codigo:'P-9',producto:'Zeta',unidades:10},{codigo:'P-3',producto:'Álbum',unidades:2},{codigo:'P-10',producto:'Regla',unidades:100},{codigo:'P-2',producto:'Álbum',unidades:2}];
+test('ascendente numérico y empates',()=>assert.deepEqual(ordenar(r,'unidades','ascending').map(x=>x.codigo),['P-3','P-2','P-9','P-10']));
+test('descendente mantiene empates',()=>assert.deepEqual(ordenar(r,'unidades','descending').map(x=>x.codigo),['P-10','P-9','P-3','P-2']));
+test('comparación de código natural',()=>assert.deepEqual(ordenar(r,'codigo','ascending').map(x=>x.codigo),['P-2','P-3','P-9','P-10']));
+test('producto ordenado según colación española',()=>assert.deepEqual(ordenar(r,'producto','ascending').map(x=>x.codigo),['P-3','P-2','P-10','P-9']));
+test('no muta lista original congelada',()=>{const copy=Object.freeze(r.slice());ordenar(copy,'unidades','ascending');assert.deepEqual(copy,r)});
+test('lista vacía',()=>assert.deepEqual(ordenar([],'unidades','descending'),[]));
+test('cero y máximo seguro',()=>assert.deepEqual(ordenar([{codigo:'A',producto:'A',unidades:Number.MAX_SAFE_INTEGER},{codigo:'B',producto:'B',unidades:0}],'unidades','ascending').map(x=>x.unidades),[0,Number.MAX_SAFE_INTEGER]));
+test('rechaza columna',()=>assert.throws(()=>ordenar(r,'precio','ascending'),TypeError));
+test('rechaza sentido',()=>assert.throws(()=>ordenar(r,'codigo','asc'),TypeError));
+test('rechaza números inválidos',()=>{for(const unidades of ['2',-1,NaN,Infinity,1.2,Number.MAX_SAFE_INTEGER+1])assert.throws(()=>ordenar([{codigo:'x',producto:'x',unidades}],'unidades','ascending'),TypeError)});
