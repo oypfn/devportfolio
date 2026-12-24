@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-12-24T21:00:00Z",
+  "days": 3,
+  "backups": [
+    {"id":"B-07","time":"2026-12-24T18:00:00Z","status":"failed","hold":false},
+    {"id":"B-06","time":"2026-12-24T01:00:00Z","status":"success","hold":false},
+    {"id":"B-05","time":"2026-12-23T19:00:00Z","status":"success","hold":false},
+    {"id":"B-04","time":"2026-12-23T01:00:00Z","status":"success","hold":false},
+    {"id":"B-03","time":"2026-12-22T01:00:00Z","status":"failed","hold":false},
+    {"id":"B-02","time":"2026-12-20T01:00:00Z","status":"success","hold":true},
+    {"id":"B-01","time":"2026-12-19T01:00:00Z","status":"success","hold":false}
+  ]
+}

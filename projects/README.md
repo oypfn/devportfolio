@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Setenta proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Setenta y un proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -74,5 +74,6 @@ Setenta proyectos independientes con guía de ejecución, datos de ejemplo y pru
 | [Totales que cuadran](totales-que-cuadran/) | Verifica páginas y subtotales aunque coincida el total general | Node.js, JSON |
 | [Route Match](route-match/) | Previsualiza coincidencias exactas y prefijos por segmentos, y rechaza reglas normalizadas duplicadas | Rust, TSV |
 | [Tabla ordenada](tabla-ordenada/) | Compara orden numérico y léxico, conserva empates y actualiza el estado de la columna activa | HTML, CSS, JavaScript |
+| [Retention Preview](retention-preview/) | Previsualiza la retención de copias por día UTC con reservas manuales y protección ante fallos | Python, JSON |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
