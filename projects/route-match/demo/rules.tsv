@@ -1,0 +1,3 @@
+prefix	/api	general
+prefix	/api/v2/	v2
+exact	/api/v2	index

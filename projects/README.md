@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Sesenta y ocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Sesenta y nueve proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -72,5 +72,6 @@ Sesenta y ocho proyectos independientes con guía de ejecución, datos de ejempl
 | [Run Budget](run-budget/) | Compara estimaciones de la siguiente fase sin consumir la reserva de limpieza | Python, JSON |
 | [Campos por motivo](campos-por-motivo/) | Conserva los valores comunes del formulario y excluye del JSON los campos del motivo anterior | JavaScript, HTML, CSS |
 | [Totales que cuadran](totales-que-cuadran/) | Verifica páginas y subtotales aunque coincida el total general | Node.js, JSON |
+| [Route Match](route-match/) | Previsualiza coincidencias exactas y prefijos por segmentos, y rechaza reglas normalizadas duplicadas | Rust, TSV |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
