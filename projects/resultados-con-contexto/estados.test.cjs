@@ -1,0 +1,15 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const {inicial,buscar,cargar,vista,recuperar}=require('./estados.js');
+test('sin carga no equivale a catálogo vacío',()=>{const v=vista(inicial());assert.equal(v.tipo,'inicial');assert.equal(v.total,null)});
+test('carga correcta muestra los tres productos ficticios',()=>{const v=vista(cargar(inicial(),'datos'));assert.equal(v.tipo,'datos');assert.equal(v.resumen,'3 de 3 productos')});
+test('consulta sin coincidencias mantiene el total del catálogo',()=>{const e=buscar(cargar(inicial(),'datos'),'bicicleta');assert.equal(vista(e).tipo,'filtro');assert.equal(vista(e).resumen,'0 de 3 productos');assert.equal(vista(recuperar(e)).filas.length,3)});
+test('consulta por acentos, mayúsculas y código',()=>{const e=cargar(inicial(),'datos');assert.equal(vista(buscar(e,' LAMPARA ')).filas[0].codigo,'A-02');assert.equal(vista(buscar(e,'a-03')).filas[0].nombre,'Estuche verde');assert.equal(vista(buscar(e,'papeleria')).filas.length,2)});
+test('catálogo vacío precede a sin coincidencias',()=>{const e=buscar(cargar(inicial(),'vacio'),'mesa');const v=vista(e);assert.equal(v.tipo,'vacio');assert.equal(v.resumen,'0 de 0 productos');assert.equal(vista(recuperar(e)).filas.length,1)});
+test('error sin carga previa carece de copia',()=>{const v=vista(cargar(inicial(),'fallo'));assert.equal(v.tipo,'error');assert.equal(v.total,null);assert.equal(v.antiguo,false);assert.equal(v.accion,'Reintentar carga')});
+test('fallo conserva los resultados y la consulta vigente',()=>{const e=buscar(cargar(inicial(),'datos'),'mesa'), f=cargar(e,'fallo');assert.equal(f.datos,e.datos);assert.equal(vista(f).resumen,'1 de 3 productos');assert.equal(vista(f).antiguo,true);assert.equal(vista(f).tipo,'antiguo');assert.equal(e.carga,'correcta')});
+test('copia anterior vacía sigue siendo una copia',()=>{const e=cargar(cargar(inicial(),'vacio'),'fallo');assert.equal(vista(e).tipo,'antiguo');assert.equal(vista(e).antiguo,true);assert.equal(vista(e).resumen,'0 de 0 productos')});
+test('filtro local se aplica a la copia anterior',()=>{const e=buscar(cargar(cargar(inicial(),'datos'),'fallo'),'bicicleta');assert.equal(vista(e).resumen,'0 de 3 productos');assert.equal(vista(e).tipo,'antiguo');assert.equal(vista(e).accion,'Reintentar carga')});
+test('reintentar reemplaza el estado de error y conserva la consulta',()=>{const e=buscar(cargar(inicial(),'fallo'),'mesa');const r=recuperar(e);assert.equal(r.consulta,'mesa');assert.equal(vista(r).tipo,'datos');assert.equal(vista(r).filas.length,1)});
+test('actualización correcta vacía reemplaza la copia anterior',()=>{const e=cargar(cargar(cargar(inicial(),'datos'),'fallo'),'vacio');assert.equal(vista(e).antiguo,false);assert.equal(vista(e).tipo,'vacio')});
+test('respuesta desconocida se rechaza',()=>assert.throws(()=>cargar(inicial(),'otra'),/desconocido/));

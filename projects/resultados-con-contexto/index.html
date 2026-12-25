@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resultados con contexto</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="estados.js"></script>
+  <script defer src="interfaz.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">CATÁLOGO · LABORATORIO DE ESTADOS</p>
+      <h1>Resultados con contexto</h1>
+      <p>Un listado vacío no siempre dice lo mismo. Explora un catálogo local sin datos reales.</p>
+    </header>
+    <section class="controles" aria-labelledby="simulacion">
+      <h2 id="simulacion">Simulación local</h2>
+      <p>Elige una respuesta de carga. Para probar un fallo inicial, reinicia antes de simular el error.</p>
+      <label for="escenario">Respuesta de carga simulada</label>
+      <div class="grupo">
+        <select id="escenario">
+          <option value="datos">Carga correcta · 3 productos</option>
+          <option value="vacio">Carga correcta · catálogo vacío</option>
+          <option value="fallo">Fallo de carga</option>
+        </select>
+        <button id="aplicar" type="button">Aplicar respuesta</button>
+        <button id="reiniciar" type="button" class="secundario">Reiniciar demo</button>
+      </div>
+    </section>
+    <section class="controles">
+      <form id="busqueda" role="search">
+        <label for="consulta">Buscar por código, producto o zona</label>
+        <div class="grupo">
+          <input id="consulta" type="search" placeholder="Ej. lámpara, A-03 o Papelería">
+          <button type="submit">Buscar</button>
+        </div>
+      </form>
+    </section>
+    <section id="panel" aria-labelledby="titulo-estado">
+      <p class="sr" id="estado" role="status" aria-atomic="true"></p>
+      <div class="cabecera-estado">
+        <span id="resumen" class="contador">Sin datos cargados</span>
+        <span id="etiqueta-antiguo" class="antiguo" hidden>DATOS ANTERIORES</span>
+      </div>
+      <h2 id="titulo-estado">Catálogo aún sin cargar</h2>
+      <p id="detalle">Carga los datos de ejemplo para comenzar.</p>
+      <button id="accion" type="button">Cargar catálogo</button>
+      <div class="tabla" id="tabla" hidden>
+        <table>
+          <caption>Productos de ejemplo</caption>
+          <thead><tr><th scope="col">Código</th><th scope="col">Producto</th><th scope="col">Zona</th></tr></thead>
+          <tbody id="filas"></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>Demostración sin red ni persistencia. El reintento carga los tres productos ficticios.</footer>
+  </main>
+</body>
+</html>
