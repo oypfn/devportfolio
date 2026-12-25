@@ -86,6 +86,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Route Match](projects/route-match/) | Previews exact and longest segment-prefix route matches and rejects duplicate normalized rules | Rust, TSV |
 | [Tabla ordenada](projects/tabla-ordenada/) | Compares numeric and lexical sorting, preserves ties and updates active column state | HTML, CSS, JavaScript |
 | [Retention Preview](projects/retention-preview/) | Previews backup retention decisions by UTC day with manual holds and failure safeguards | Python, JSON |
+| [Portable Paths](projects/portable-paths/) | Audits a file manifest for ASCII case collisions and selected Windows naming issues | Rust, text manifests |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
