@@ -1,0 +1,16 @@
+const {test}=require("node:test");
+const assert=require("node:assert/strict");
+const c=require("./estado.js");
+const base="https://ejemplo.test/catalogo";
+test("enlace sin filtros",()=>assert.deepEqual(c.leer(base),{categoria:"todos",pagina:1}));
+test("lectura de enlace directo",()=>assert.deepEqual(c.leer(base+"?categoria=tecnologia&pagina=2"),{categoria:"tecnologia",pagina:2}));
+test("categoría inválida",()=>assert.equal(c.leer(base+"?categoria=otro").categoria,"todos"));
+test("página no positiva, decimal, no segura, exponentes o espacios",()=>{for(const n of ["0","-1","1.5","9007199254740992","1e2","+2","01"," 2"]) assert.equal(c.normalizar("todos",n).pagina,1);});
+test("página válida fuera de rango se limita",()=>assert.equal(c.normalizar("libros",99).pagina,2));
+test("duplicados gestionados: primera aparición",()=>assert.deepEqual(c.leer(base+"?categoria=libros&categoria=tecnologia&pagina=2&pagina=1"),{categoria:"libros",pagina:2}));
+test("serialización elimina duplicados propios y conserva otros",()=>{let u=new URL(c.escribir(base+"?ref=a&ref=b&categoria=libros&categoria=otro&pagina=2#lista",{categoria:"tecnologia",pagina:1}));assert.deepEqual(u.searchParams.getAll("ref"),["a","b"]);assert.deepEqual(u.searchParams.getAll("categoria"),["tecnologia"]);assert.equal(u.searchParams.has("pagina"),false);assert.equal(u.hash,"#lista");});
+test("valores ajenos con unicode y espacios conservados",()=>{let u=new URL(c.escribir(base+"?ref=%C3%B1%20a%2B",{categoria:"libros",pagina:2}));assert.equal(u.searchParams.get("ref"),"ñ a+");});
+test("roundtrip de estados válidos",()=>{for(const cat of ["todos","tecnologia","libros","papeleria"])for(let i=1;i<=5;i++){let s=c.normalizar(cat,i);assert.deepEqual(c.leer(c.escribir(base,s)),s);}});
+test("página 2 de tecnología",()=>assert.deepEqual(c.vista({categoria:"tecnologia",pagina:2}).filas.map(a=>a.nombre),["Monitor","Cable USB"]));
+test("última página parcial",()=>{const v=c.vista({categoria:"libros",pagina:2});assert.equal(v.paginas,2);assert.deepEqual(v.filas.map(x=>x.nombre),["Diseño web"]);});
+test("canonicalización estable",()=>{let u=c.escribir(base+"?ref=mail&pagina=9",{categoria:"libros",pagina:9});assert.equal(c.escribir(u,c.leer(u)),u);});

@@ -88,6 +88,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Retention Preview](projects/retention-preview/) | Previews backup retention decisions by UTC day with manual holds and failure safeguards | Python, JSON |
 | [Portable Paths](projects/portable-paths/) | Audits a file manifest for ASCII case collisions and selected Windows naming issues | Rust, text manifests |
 | [Resultados con contexto](projects/resultados-con-contexto/) | Distinguishes empty catalogs, no matches and load errors while preserving clearly labelled prior results | HTML, CSS, JavaScript |
+| [Páginas sin perder el filtro](projects/paginas-sin-perder-el-filtro/) | Restores category and page from a catalog URL while preserving unrelated parameters and avoiding duplicate history entries | HTML, CSS, JavaScript |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

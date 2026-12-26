@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Páginas sin perder el filtro</title><link rel="stylesheet" href="estilo.css"><script defer src="estado.js"></script><script defer src="interfaz.js"></script></head>
+<body><main>
+  <header><span>LAB · URL / NAVEGACIÓN</span><h1>Páginas sin perder el filtro</h1><p>El catálogo recuerda la categoría y la página a través del enlace.</p></header>
+  <section class="panel" aria-labelledby="titulo">
+    <h2 id="titulo">Catálogo de ejemplo</h2>
+    <label for="categoria">Categoría</label>
+    <select id="categoria"><option value="todos">Todos</option><option value="tecnologia">Tecnología</option><option value="libros">Libros</option><option value="papeleria">Papelería</option></select>
+    <p id="estado" role="status"></p><ul id="lista"></ul>
+    <nav aria-label="Paginación"><button id="anterior" type="button">Anterior</button><button id="siguiente" type="button">Siguiente</button></nav>
+    <div class="url"><strong>Enlace a esta vista</strong><a id="enlace" href=""></a></div>
+  </section>
+  <aside>Prueba: filtra por tecnología, avanza una página y cambia a libros. Después usa Atrás en tu navegador.</aside>
+</main></body></html>

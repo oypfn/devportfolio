@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Setenta y tres proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Setenta y cuatro proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -77,5 +77,6 @@ Setenta y tres proyectos independientes con guía de ejecución, datos de ejempl
 | [Retention Preview](retention-preview/) | Previsualiza la retención de copias por día UTC con reservas manuales y protección ante fallos | Python, JSON |
 | [Portable Paths](portable-paths/) | Audita un manifiesto de archivos para detectar colisiones de mayúsculas ASCII y ciertos problemas de nombres en Windows | Rust, text manifests |
 | [Resultados con contexto](resultados-con-contexto/) | Distingue catálogos vacíos, búsquedas sin coincidencias y errores de carga, conservando resultados anteriores identificados | HTML, CSS, JavaScript |
+| [Páginas sin perder el filtro](paginas-sin-perder-el-filtro/) | Recupera la categoría y página desde la URL, conserva parámetros ajenos y evita entradas de historial duplicadas | HTML, CSS, JavaScript |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
