@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Setenta y cuatro proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Setenta y cinco proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -78,5 +78,6 @@ Setenta y cuatro proyectos independientes con guía de ejecución, datos de ejem
 | [Portable Paths](portable-paths/) | Audita un manifiesto de archivos para detectar colisiones de mayúsculas ASCII y ciertos problemas de nombres en Windows | Rust, text manifests |
 | [Resultados con contexto](resultados-con-contexto/) | Distingue catálogos vacíos, búsquedas sin coincidencias y errores de carga, conservando resultados anteriores identificados | HTML, CSS, JavaScript |
 | [Páginas sin perder el filtro](paginas-sin-perder-el-filtro/) | Recupera la categoría y página desde la URL, conserva parámetros ajenos y evita entradas de historial duplicadas | HTML, CSS, JavaScript |
+| [Bounded Report Reader](bounded-report-reader/) | Lee JSON Lines locales con límite de bytes por registro y emite el resumen solo tras llegar al fin sin errores | Python, JSON Lines |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
