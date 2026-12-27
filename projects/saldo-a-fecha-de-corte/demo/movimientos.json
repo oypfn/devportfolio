@@ -1,0 +1,7 @@
+[
+  {"id":"M01","fecha_efectiva":"2026-12-01","fecha_registro":"2026-12-01","centimos":100000},
+  {"id":"M02","fecha_efectiva":"2026-12-10","fecha_registro":"2026-12-10","centimos":25000},
+  {"id":"M03","fecha_efectiva":"2026-12-20","fecha_registro":"2026-12-20","centimos":-15000},
+  {"id":"M04","fecha_efectiva":"2026-12-29","fecha_registro":"2027-01-04","centimos":-18000},
+  {"id":"M05","fecha_efectiva":"2027-01-02","fecha_registro":"2026-12-31","centimos":70000}
+]
