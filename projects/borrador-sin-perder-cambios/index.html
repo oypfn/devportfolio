@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrador sin perder cambios</title><link rel="stylesheet" href="estilo.css"></head>
+<body><main><header><span class="kicker">LAB · INTERFAZ LOCAL</span><h1>Borrador sin perder cambios</h1><p>Un registro abierto, un borrador y una referencia guardada.</p></header>
+<nav aria-label="Registros"><button type="button" id="registro-A">Registro A</button><button type="button" id="registro-B">Registro B</button></nav>
+<section class="panel"><div class="barra"><h2 id="actual"></h2><p id="estado" role="status"></p></div>
+<label for="titulo">Título</label><input id="titulo" maxlength="40">
+<label for="nota">Nota</label><textarea id="nota" maxlength="120" rows="3"></textarea>
+<p id="error" role="alert"></p><button class="primario" type="button" id="guardar">Guardar en memoria</button>
+<aside><span class="kicker">REFERENCIA GUARDADA</span><p id="base"></p></aside>
+</section>
+<section class="confirmacion" id="confirmacion" hidden aria-labelledby="destino"><h2 id="destino"></h2><p>Si cancelas, tu borrador permanece abierto.</p><div class="acciones"><button id="cancelar" type="button">Seguir editando</button><button id="descartar" class="peligro" type="button">Descartar y abrir</button></div></section>
+<footer>Datos ficticios · Sin servidor ni persistencia después de recargar.</footer>
+</main><script src="estado.js"></script><script src="interfaz.js"></script></body></html>

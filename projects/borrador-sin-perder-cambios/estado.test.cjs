@@ -1,0 +1,17 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const crear = require('./estado.js');
+const fresh = () => crear({A:{titulo:'Mesa',nota:'Lista'},B:{titulo:'Silla',nota:'Azul'}});
+test('inicia limpio con copia separada',()=>{let m=fresh();let a=m.estado();a.borrador.titulo='x';assert.equal(m.estado().borrador.titulo,'Mesa');assert.equal(m.estado().sucio,false)});
+test('modificar título ensucia sin tocar base',()=>{let m=fresh();m.editar('titulo','Mesa 2');assert.equal(m.estado().guardado.titulo,'Mesa');assert.equal(m.estado().sucio,true)});
+test('volver al valor inicial limpia',()=>{let m=fresh();m.editar('nota','Otra');m.editar('nota','Lista');assert.equal(m.estado().sucio,false)});
+test('cambio limpio abre directamente',()=>{let m=fresh();assert.equal(m.elegir('B'),true);assert.equal(m.estado().id,'B')});
+test('cambio sucio solicita confirmación',()=>{let m=fresh();m.editar('nota','Otra');m.elegir('B');assert.equal(m.estado().id,'A');assert.equal(m.estado().pendiente,'B')});
+test('cancelar conserva borrador',()=>{let m=fresh();m.editar('nota','Otra');m.elegir('B');m.cancelar();assert.equal(m.estado().borrador.nota,'Otra');assert.equal(m.estado().pendiente,null)});
+test('descartar y volver recupera base',()=>{let m=fresh();m.editar('nota','Otra');m.elegir('B');m.descartar();m.elegir('A');assert.equal(m.estado().borrador.nota,'Lista')});
+test('guardar actualiza referencia y se conserva al volver',()=>{let m=fresh();m.editar('nota','Otra');m.guardar();assert.equal(m.estado().sucio,false);m.elegir('B');m.elegir('A');assert.equal(m.estado().guardado.nota,'Otra')});
+test('título vacío o blanco impide guardar',()=>{let m=fresh();for(let x of ['', '  ']){m.editar('titulo',x);assert.equal(m.guardar(),false)}});
+test('límites exactos 40/120',()=>{let m=fresh();m.editar('titulo','x'.repeat(40));m.editar('nota','z'.repeat(120));assert.ok(m.guardar());m.editar('titulo','x'.repeat(41));assert.equal(m.guardar(),false)});
+test('selección inexistente y misma id no alteran estado',()=>{let m=fresh();assert.equal(m.elegir('Z'),false);assert.equal(m.elegir('A'),false);assert.equal(m.estado().id,'A')});
+test('durante confirmación no se permite editar o guardar',()=>{let m=fresh();m.editar('nota','Otra');m.elegir('B');assert.equal(m.editar('nota','X'),false);assert.equal(m.guardar(),false);assert.equal(m.elegir('A'),false);assert.equal(m.estado().borrador.nota,'Otra')});
+test('rechaza campo desconocido y tipo no cadena',()=>{let m=fresh();assert.equal(m.editar('foo','x'),false);assert.equal(m.editar('titulo',2),false);assert.equal(m.estado().sucio,false)});
