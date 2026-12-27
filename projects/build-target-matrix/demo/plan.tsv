@@ -1,0 +1,5 @@
+os	arch	toolchain
+linux	x64	stable
+linux	arm64	stable
+macos	arm64	stable
+windows	x64	stable

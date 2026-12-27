@@ -1,0 +1,6 @@
+os	arch	toolchain	status
+linux	x64	stable	pass
+macos	arm64	stable	pass
+macos	arm64	stable	fail
+windows	x64	stable	fail
+linux	x64	beta	pass

@@ -90,6 +90,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Resultados con contexto](projects/resultados-con-contexto/) | Distinguishes empty catalogs, no matches and load errors while preserving clearly labelled prior results | HTML, CSS, JavaScript |
 | [Páginas sin perder el filtro](projects/paginas-sin-perder-el-filtro/) | Restores category and page from a catalog URL while preserving unrelated parameters and avoiding duplicate history entries | HTML, CSS, JavaScript |
 | [Bounded Report Reader](projects/bounded-report-reader/) | Reads local JSON Lines with a per-record byte limit and emits a summary only after clean EOF | Python, JSON Lines |
+| [Build Target Matrix](projects/build-target-matrix/) | Reconciles planned CI target tuples with observed results, separating missing, ambiguous and unexpected outcomes | Rust, TSV |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
