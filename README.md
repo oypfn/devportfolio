@@ -93,6 +93,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Build Target Matrix](projects/build-target-matrix/) | Reconciles planned CI target tuples with observed results, separating missing, ambiguous and unexpected outcomes | Rust, TSV |
 | [Borrador sin perder cambios](projects/borrador-sin-perder-cambios/) | Separates local drafts from saved values and requires an explicit discard decision before switching records | HTML, CSS, JavaScript |
 | [Saldo a fecha de corte](projects/saldo-a-fecha-de-corte/) | Reconstructs synthetic balances at an effective cutoff using a separate recording-date cutoff | Python, SQLite, JSON |
+| [Byte Range Lab](projects/byte-range-lab/) | Models single HTTP byte-range selections against a known representation length | Rust, HTTP |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

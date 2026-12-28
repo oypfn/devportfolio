@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Setenta y ocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Setenta y nueve proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -82,5 +82,6 @@ Setenta y ocho proyectos independientes con guía de ejecución, datos de ejempl
 | [Build Target Matrix](build-target-matrix/) | Concilia combinaciones previstas de CI con resultados observados y distingue ausencias, ambigüedades e imprevistos | Rust, TSV |
 | [Borrador sin perder cambios](borrador-sin-perder-cambios/) | Separa borradores y valores guardados y exige una decisión explícita antes de descartar al cambiar de registro | HTML, CSS, JavaScript |
 | [Saldo a fecha de corte](saldo-a-fecha-de-corte/) | Reconstruye saldos ficticios con un corte efectivo y otro de fecha de registro | Python, SQLite, JSON |
+| [Byte Range Lab](byte-range-lab/) | Modela selecciones de un único rango HTTP de bytes frente a una longitud conocida | Rust, HTTP |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
