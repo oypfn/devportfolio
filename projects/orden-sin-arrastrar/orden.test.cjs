@@ -1,0 +1,16 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { mover } = require('./orden.js');
+const base = Object.freeze(['a','b','c'].map(id => Object.freeze({id})));
+const ids = resultado => resultado.tareas.map(t => t.id);
+test('sube una posición', () => assert.deepEqual(ids(mover(base,'c',-1)), ['a','c','b']));
+test('baja una posición', () => assert.deepEqual(ids(mover(base,'a',1)), ['b','a','c']));
+test('primera posición no sube', () => assert.equal(mover(base,'a',-1).motivo,'límite'));
+test('última posición no baja', () => assert.equal(mover(base,'c',1).tareas,base));
+test('identificador desconocido', () => assert.equal(mover(base,'x',1).motivo,'desconocido'));
+test('lista vacía', () => assert.equal(mover([],'a',-1).cambiado,false));
+test('una tarea no cambia', () => assert.equal(mover([base[0]],'a',1).cambiado,false));
+test('no modifica la entrada', () => { const r=mover(base,'b',-1); assert.notEqual(r.tareas,base); assert.deepEqual(base.map(t=>t.id),['a','b','c']); });
+test('conserva objetos y posición de la tarea', () => { const r=mover(base,'b',-1); assert.equal(r.tareas[0],base[1]); assert.equal(r.posicion,1); });
+test('rechaza desplazamientos fuera de un paso', () => assert.throws(()=>mover(base,'a',2),TypeError));
+test('subir y bajar deshacen el intercambio', () => assert.deepEqual(ids(mover(mover(base,'b',-1).tareas,'b',1)),['a','b','c']));

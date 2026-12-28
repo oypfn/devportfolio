@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orden sin arrastrar</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="orden.js"></script>
+  <script defer src="interfaz.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="etiqueta">FLUJO DE TRABAJO · DEMO LOCAL</p>
+      <h1>Orden sin arrastrar</h1>
+      <p>Reordena prioridades con los botones Subir y Bajar.</p>
+    </header>
+    <section aria-labelledby="titulo">
+      <div class="cabecera"><h2 id="titulo">Cola de tareas</h2><span class="contador">3 tareas</span></div>
+      <ol id="lista" aria-label="Prioridades"></ol>
+      <p id="mensaje" role="status" aria-atomic="true">Orden inicial cargado.</p>
+      <button id="restaurar" type="button">Restaurar orden inicial</button>
+    </section>
+    <footer><span>HTML · CSS · JavaScript</span><span>Datos ficticios</span></footer>
+  </main>
+</body>
+</html>

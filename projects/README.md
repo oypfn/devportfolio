@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Setenta y nueve proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Ochenta proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -83,5 +83,6 @@ Setenta y nueve proyectos independientes con guía de ejecución, datos de ejemp
 | [Borrador sin perder cambios](borrador-sin-perder-cambios/) | Separa borradores y valores guardados y exige una decisión explícita antes de descartar al cambiar de registro | HTML, CSS, JavaScript |
 | [Saldo a fecha de corte](saldo-a-fecha-de-corte/) | Reconstruye saldos ficticios con un corte efectivo y otro de fecha de registro | Python, SQLite, JSON |
 | [Byte Range Lab](byte-range-lab/) | Modela selecciones de un único rango HTTP de bytes frente a una longitud conocida | Rust, HTTP |
+| [Orden sin arrastrar](orden-sin-arrastrar/) | Reordena una cola de tareas con controles explícitos, límites y mensajes de estado | HTML, CSS, JavaScript |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
