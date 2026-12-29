@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Detalles sin perder contexto</title><link rel="stylesheet" href="estilo.css"><script defer src="estado.js"></script><script defer src="interfaz.js"></script></head>
+<body><main>
+<header><p class="eyebrow">LAB DE INTERFACES / PEDIDOS</p><h1>Detalles sin perder contexto</h1><p>Abre los detalles de un pedido, filtra la tabla y vuelve sin perder tu selección.</p></header>
+<section class="panel" aria-labelledby="pedidos">
+<div class="toolbar"><h2 id="pedidos">Pedidos de ejemplo</h2><label for="filtro">Estado <select id="filtro"><option value="todos">Todos</option><option value="pendiente">Pendientes</option><option value="enviado">Enviados</option></select></label></div>
+<p id="mensaje" role="status" aria-atomic="true"></p>
+<table><caption>Catálogo de pedidos ficticios</caption><thead><tr><th scope="col">Pedido</th><th scope="col">Estado</th><th scope="col">Detalles</th></tr></thead><tbody>
+<tr id="fila-p101"><th scope="row">P-101</th><td>Pendiente</td><td><button type="button" id="boton-p101" aria-controls="detalle-p101" aria-expanded="false">Detalles P-101</button></td></tr>
+<tr id="detalle-p101" hidden><td colspan="3"><div class="detail"><strong>P-101 · Preparación</strong><p>2 paquetes · Revisión de dirección pendiente.</p></div></td></tr>
+<tr id="fila-p102"><th scope="row">P-102</th><td>Enviado</td><td><button type="button" id="boton-p102" aria-controls="detalle-p102" aria-expanded="false">Detalles P-102</button></td></tr>
+<tr id="detalle-p102" hidden><td colspan="3"><div class="detail"><strong>P-102 · Expedición</strong><p>1 paquete · Entrega prevista el martes.</p></div></td></tr>
+<tr id="fila-p103"><th scope="row">P-103</th><td>Pendiente</td><td><button type="button" id="boton-p103" aria-controls="detalle-p103" aria-expanded="false">Detalles P-103</button></td></tr>
+<tr id="detalle-p103" hidden><td colspan="3"><div class="detail"><strong>P-103 · Preparación</strong><p>3 paquetes · Etiquetas pendientes.</p></div></td></tr>
+</tbody></table>
+<p class="hint">Los detalles abiertos se recuerdan por pedido durante esta sesión, aunque el filtro los oculte. No se guardan al recargar.</p></section></main></body></html>

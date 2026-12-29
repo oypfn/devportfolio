@@ -97,6 +97,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Orden sin arrastrar](projects/orden-sin-arrastrar/) | Reorders a task queue with explicit move buttons, boundary controls and contextual status | HTML, CSS, JavaScript |
 | [SQLite Lock Budget](projects/sqlite-lock-budget/) | Demonstrates SQLite write contention and an explicit post-release retry with measured persisted outcomes | Python, SQLite |
 | [Version Order Lab](projects/version-order-lab/) | Compares string order and Semantic Versioning precedence while validating version labels | Rust |
+| [Detalles sin perder contexto](projects/detalles-sin-perder-contexto/) | Preserves per-order disclosure intent across filters while keeping visible details and expanded state synchronized | HTML, CSS, JavaScript |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

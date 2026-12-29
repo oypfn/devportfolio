@@ -1,0 +1,15 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const m=require('./estado.js');
+const row=(s,id)=>m.proyectar(s).find(r=>r.id===id);
+test('tres filas visibles, ningún detalle al inicio',()=>{const p=m.proyectar(m.inicial());assert.equal(p.length,3);assert.ok(p.every(r=>r.filaVisible&&!r.detalleVisible&&!r.expandido));});
+test('alternar un pedido no abre otro',()=>{const s=m.alternar(m.inicial(),'p101');assert.equal(row(s,'p101').detalleVisible,true);assert.equal(row(s,'p102').detalleVisible,false);});
+test('doble alternancia lo cierra',()=>{let s=m.alternar(m.inicial(),'p102');s=m.alternar(s,'p102');assert.deepEqual(s.abiertos,[]);});
+test('varios pedidos pueden abrirse de forma independiente',()=>{let s=m.alternar(m.inicial(),'p101');s=m.alternar(s,'p102');assert.equal(m.proyectar(s).filter(r=>r.detalleVisible).length,2);});
+test('filtrar oculta fila, detalle y estado expandido',()=>{let s=m.alternar(m.inicial(),'p101');s=m.filtrar(s,'enviado');assert.deepEqual(row(s,'p101'),{id:'p101',filaVisible:false,detalleVisible:false,expandido:false});});
+test('volver al filtro todos conserva la intención',()=>{let s=m.alternar(m.inicial(),'p101');s=m.filtrar(s,'enviado');s=m.filtrar(s,'todos');assert.equal(row(s,'p101').detalleVisible,true);});
+test('cerrar otro visible no altera un pedido filtrado',()=>{let s=m.alternar(m.inicial(),'p101');s=m.alternar(s,'p102');s=m.filtrar(s,'enviado');s=m.alternar(s,'p102');s=m.filtrar(s,'todos');assert.deepEqual(s.abiertos,['p101']);});
+test('id desconocido no modifica',()=>{const s=m.inicial();assert.equal(m.alternar(s,'no'),s);});
+test('alternar fila filtrada no modifica',()=>{const s=m.filtrar(m.inicial(),'enviado');assert.equal(m.alternar(s,'p101'),s);});
+test('filtro desconocido no modifica',()=>{const s=m.inicial();assert.equal(m.filtrar(s,'no'),s);});
+test('estado anterior no se muta',()=>{const s=m.inicial();const t=m.alternar(s,'p101');const u=m.filtrar(t,'enviado');assert.deepEqual(s.abiertos,[]);assert.equal(t.filtro,'todos');assert.equal(u.filtro,'enviado');});
