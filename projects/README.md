@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Ochenta y tres proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Ochenta y cuatro proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -87,5 +87,6 @@ Ochenta y tres proyectos independientes con guía de ejecución, datos de ejempl
 | [SQLite Lock Budget](sqlite-lock-budget/) | Demuestra la contención de escritura en SQLite y un reintento explícito tras liberar la transacción, con resultados persistidos comprobados | Python, SQLite |
 | [Version Order Lab](version-order-lab/) | Compara el orden textual y la precedencia de versionado semántico, validando las etiquetas | Rust |
 | [Detalles sin perder contexto](detalles-sin-perder-contexto/) | Conserva los detalles abiertos por pedido al filtrar y sincroniza su visibilidad con el estado expandido | HTML, CSS, JavaScript |
+| [Una activa, historial intacto](una-activa-historial-intacto/) | Limita cada recurso a una asignación activa, conserva el historial y revierte reemplazos fallidos | Python, SQLite |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
