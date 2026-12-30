@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deshacer sin borrar cambios posteriores</title>
+<link rel="stylesheet" href="estilo.css"><script defer src="estado.js"></script><script defer src="interfaz.js"></script></head>
+<body><main>
+<header><p class="etiqueta">Laboratorio de interfaz · datos ficticios</p><h1>Deshacer sin borrar cambios posteriores</h1><p>El archivo de cada tarea se revierte de forma independiente. Prueba a archivar T-01 y T-02, y después deshacer solo T-01.</p></header>
+<section aria-label="Tareas"><h2 id="contador">3 activas · 0 archivadas</h2>
+<ul>
+<li><div><small>T-01</small><h3>Revisar catálogo</h3></div><span class="estado" id="estado-T-01">Activa</span><div class="controles"><button type="button" id="archivo-T-01">Archivar T-01</button><button type="button" class="deshacer" id="deshacer-T-01" disabled>Deshacer T-01</button></div></li>
+<li><div><small>T-02</small><h3>Validar pedidos</h3></div><span class="estado" id="estado-T-02">Activa</span><div class="controles"><button type="button" id="archivo-T-02">Archivar T-02</button><button type="button" class="deshacer" id="deshacer-T-02" disabled>Deshacer T-02</button></div></li>
+<li><div><small>T-03</small><h3>Resolver incidencia</h3></div><span class="estado" id="estado-T-03">Activa</span><div class="controles"><button type="button" id="archivo-T-03">Archivar T-03</button><button type="button" class="deshacer" id="deshacer-T-03" disabled>Deshacer T-03</button></div></li>
+</ul>
+<p id="mensaje" role="status" aria-atomic="true">Sin cambios todavía.</p></section>
+<aside><strong>La clave:</strong> deshacer solo funciona con el ID y la revisión del archivo actual. No se repone una copia completa de la lista. Restaurar manualmente invalida el archivo anterior.</aside>
+<footer>Prueba local, en memoria. Recargar restablece los datos de ejemplo.</footer>
+</main></body></html>

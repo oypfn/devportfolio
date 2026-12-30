@@ -1,0 +1,17 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const {inicial,cambiar}=require('./estado.js');
+const arch=(s,id)=>cambiar(s,id,'archivar').filas;
+const token=(s,id)=>s.find(r=>r.id===id).token;
+test('tres tareas activas inicialmente',()=>assert.ok(inicial().every(f=>!f.archivada&&f.token===null&&f.revision===0)));
+test('archivo produce token de revision',()=>{let s=arch(inicial(),'T-01');assert.equal(token(s,'T-01'),1);assert.equal(s[0].archivada,true);});
+test('deshacer anterior conserva archivo posterior',()=>{const s=arch(arch(inicial(),'T-01'),'T-02');const r=cambiar(s,'T-01','deshacer',token(s,'T-01'));assert.equal(r.resultado,'deshecha');assert.equal(r.filas[0].archivada,false);assert.equal(r.filas[1],s[1]);assert.equal(r.filas[1].archivada,true);});
+test('se pueden deshacer en orden inverso',()=>{let s=arch(arch(inicial(),'T-01'),'T-02');s=cambiar(s,'T-02','deshacer',1).filas;s=cambiar(s,'T-01','deshacer',1).filas;assert.ok(s.every(f=>!f.archivada));});
+test('doble archivo no crea nuevo token',()=>{const s=arch(inicial(),'T-01');const r=cambiar(s,'T-01','archivar');assert.equal(r.filas,s);assert.equal(r.resultado,'sin-cambio');});
+test('doble deshacer no restaura dos veces',()=>{let s=arch(inicial(),'T-01');s=cambiar(s,'T-01','deshacer',1).filas;assert.equal(cambiar(s,'T-01','deshacer',1).resultado,'caducada');});
+test('restaurar manualmente invalida token',()=>{let s=arch(inicial(),'T-01');s=cambiar(s,'T-01','restaurar').filas;assert.equal(cambiar(s,'T-01','deshacer',1).filas,s);});
+test('nuevo archivo no acepta revision vieja',()=>{let s=arch(inicial(),'T-01');s=cambiar(s,'T-01','restaurar').filas;s=arch(s,'T-01');assert.equal(token(s,'T-01'),3);const r=cambiar(s,'T-01','deshacer',1);assert.equal(r.resultado,'caducada');assert.equal(r.filas,s);assert.equal(cambiar(s,'T-01','deshacer',3).resultado,'deshecha');});
+test('token de tipo incorrecto se rechaza',()=>{const s=arch(inicial(),'T-01');for(const t of ['1',undefined,null,NaN])assert.equal(cambiar(s,'T-01','deshacer',t).resultado,'caducada');});
+test('id desconocido no modifica',()=>{const s=inicial();assert.equal(cambiar(s,'T-99','archivar').filas,s);});
+test('accion desconocida no modifica',()=>{const s=inicial();assert.equal(cambiar(s,'T-01','???').filas,s);});
+test('sin mutacion y referencias independientes',()=>{const s=inicial();s.forEach(Object.freeze);Object.freeze(s);const n=arch(s,'T-01');assert.equal(s[0].archivada,false);assert.equal(n[1],s[1]);assert.notEqual(s[0],n[0]);});
