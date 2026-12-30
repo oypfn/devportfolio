@@ -101,6 +101,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Una activa, historial intacto](projects/una-activa-historial-intacto/) | Enforces at most one active assignment per resource while retaining historical rows and rolling back failed replacements | Python, SQLite |
 | [Retry Eligibility Matrix](projects/retry-eligibility-matrix/) | Classifies synthetic HTTP retry eligibility by method semantics, explicit evidence, and request replayability | Rust, HTTP |
 | [Deshacer sin borrar cambios posteriores](projects/deshacer-sin-borrar-cambios-posteriores/) | Reverses one task archive by ID and revision without discarding later independent changes | HTML, CSS, JavaScript |
+| [Foreign Key Preflight](projects/foreign-key-preflight/) | Reports existing SQLite foreign-key violations separately from enforcement of new writes, using a local read-only audit | Python, SQLite |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 

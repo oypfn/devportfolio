@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Ochenta y seis proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Ochenta y siete proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -90,5 +90,6 @@ Ochenta y seis proyectos independientes con guía de ejecución, datos de ejempl
 | [Una activa, historial intacto](una-activa-historial-intacto/) | Limita cada recurso a una asignación activa, conserva el historial y revierte reemplazos fallidos | Python, SQLite |
 | [Retry Eligibility Matrix](retry-eligibility-matrix/) | Clasifica reintentos HTTP hipotéticos según semántica del método, evidencia explícita y posibilidad de reproducir la petición | Rust, HTTP |
 | [Deshacer sin borrar cambios posteriores](deshacer-sin-borrar-cambios-posteriores/) | Deshace el archivo de una tarea por ID y revisión sin borrar cambios posteriores independientes | HTML, CSS, JavaScript |
+| [Foreign Key Preflight](foreign-key-preflight/) | Detecta infracciones de claves foráneas existentes en SQLite, independientemente de la protección de nuevas escrituras | Python, SQLite |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
