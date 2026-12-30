@@ -99,6 +99,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Version Order Lab](projects/version-order-lab/) | Compares string order and Semantic Versioning precedence while validating version labels | Rust |
 | [Detalles sin perder contexto](projects/detalles-sin-perder-contexto/) | Preserves per-order disclosure intent across filters while keeping visible details and expanded state synchronized | HTML, CSS, JavaScript |
 | [Una activa, historial intacto](projects/una-activa-historial-intacto/) | Enforces at most one active assignment per resource while retaining historical rows and rolling back failed replacements | Python, SQLite |
+| [Retry Eligibility Matrix](projects/retry-eligibility-matrix/) | Classifies synthetic HTTP retry eligibility by method semantics, explicit evidence, and request replayability | Rust, HTTP |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
