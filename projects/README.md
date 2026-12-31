@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Ochenta y ocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Ochenta y nueve proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -92,5 +92,6 @@ Ochenta y ocho proyectos independientes con guía de ejecución, datos de ejempl
 | [Deshacer sin borrar cambios posteriores](deshacer-sin-borrar-cambios-posteriores/) | Deshace el archivo de una tarea por ID y revisión sin borrar cambios posteriores independientes | HTML, CSS, JavaScript |
 | [Foreign Key Preflight](foreign-key-preflight/) | Detecta infracciones de claves foráneas existentes en SQLite, independientemente de la protección de nuevas escrituras | Python, SQLite |
 | [Vary Variant Lab](vary-variant-lab/) | Compara campos HTTP nominados por Vary, distinguiendo coincidencias exactas, ausencia, comodín y revisión semántica | Rust, HTTP |
+| [Guardar sin perder ediciones](guardar-sin-perder-ediciones/) | Confirma solo el valor enviado del formulario, conserva ediciones posteriores y recalcula los cambios pendientes | HTML, CSS, JavaScript |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.

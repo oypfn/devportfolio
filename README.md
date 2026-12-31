@@ -103,6 +103,7 @@ A responsive portfolio site to present selected software projects, technical int
 | [Deshacer sin borrar cambios posteriores](projects/deshacer-sin-borrar-cambios-posteriores/) | Reverses one task archive by ID and revision without discarding later independent changes | HTML, CSS, JavaScript |
 | [Foreign Key Preflight](projects/foreign-key-preflight/) | Reports existing SQLite foreign-key violations separately from enforcement of new writes, using a local read-only audit | Python, SQLite |
 | [Vary Variant Lab](projects/vary-variant-lab/) | Compares nominated HTTP request fields for a synthetic stored response, separating exact matches, absence mismatches, wildcard and semantic review | Rust, HTTP |
+| [Guardar sin perder ediciones](projects/guardar-sin-perder-ediciones/) | Confirms only the submitted form snapshot while preserving later edits and recalculating unsaved changes | HTML, CSS, JavaScript |
 
 Each project has a setup guide, runnable examples and automated tests. See the [project directory](projects/) for details.
 
