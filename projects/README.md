@@ -1,6 +1,6 @@
 # Proyectos de desarrollo de aplicaciones
 
-Ochenta y siete proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
+Ochenta y ocho proyectos independientes con guía de ejecución, datos de ejemplo y pruebas automatizadas.
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -91,5 +91,6 @@ Ochenta y siete proyectos independientes con guía de ejecución, datos de ejemp
 | [Retry Eligibility Matrix](retry-eligibility-matrix/) | Clasifica reintentos HTTP hipotéticos según semántica del método, evidencia explícita y posibilidad de reproducir la petición | Rust, HTTP |
 | [Deshacer sin borrar cambios posteriores](deshacer-sin-borrar-cambios-posteriores/) | Deshace el archivo de una tarea por ID y revisión sin borrar cambios posteriores independientes | HTML, CSS, JavaScript |
 | [Foreign Key Preflight](foreign-key-preflight/) | Detecta infracciones de claves foráneas existentes en SQLite, independientemente de la protección de nuevas escrituras | Python, SQLite |
+| [Vary Variant Lab](vary-variant-lab/) | Compara campos HTTP nominados por Vary, distinguiendo coincidencias exactas, ausencia, comodín y revisión semántica | Rust, HTTP |
 
 Cada guía incluye instrucciones para ejecutar las pruebas desde la carpeta del proyecto.
